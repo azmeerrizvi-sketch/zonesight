@@ -1,0 +1,985 @@
+{
+ "version": 1,
+ "source": "dataset/train.jsonl (concept Q&A) + youtube-batch-2026-11-25 (dataset/v5_additions.jsonl)",
+ "count": 163,
+ "passages": [
+  {
+   "id": "passage-001",
+   "concept": "Describe Equilibrium With An Example Of",
+   "question": "Describe equilibrium with an example of how price behaves around it.",
+   "text": "We can see the mean-reverting characteristic of volatility if we compare Figure 20-2 , the three-month volatility of gold, with Figure 20-4 , the price of gold over the same period. 4 Both prices and volatility sometimes rise and sometimes fall. But unlike the price of an underlying contract, which can move in one direction for long periods of time, there seems to be an equilibrium number to which volatility tends to return. Over the 10-year period in question, the price of gold rose from under $300 per ounce to over $1,400 per ounce. Although prices fluctuated, they never again reached the lows of 2001. On the other hand, gold volatility, in spite of dramatic fluctuations between a low of 9"
+  },
+  {
+   "id": "passage-002",
+   "concept": "What Is Liquidity In Trading Explain",
+   "question": "What is liquidity in trading? Explain it clearly.",
+   "text": "• Trade significantly less on the open or not at all. • Limit the number of stocks you are trading. The market will probably correct soon as algos will be introduced, ending the low-volume liquidity. But if this doesn't happen, then no matter. We then will just have new patterns to exploit. Thoughts? Bella If I cannot get a fill on the bid where it seems I should, I might say, \"Why can't I get filled. I am a part of this (expletive deleted) market place as well.\" I fight being complacent with my trading because of my comfortable upbringing. \"I'm up enough on the day, so now it's time to check out ESPN.com.\" I battle with this harmful mindset every day I am decidedly positive. I'm a well-adju"
+  },
+  {
+   "id": "passage-003",
+   "concept": "How Does Trading Psychology Work In",
+   "question": "How does trading psychology work in a trade setup?",
+   "text": "Andrew Menaker, one of SMB's outside trading coaches, was in town filming a psychology training program with me for SMBU. There was a planned dinner with Dr. Menaker and some of our traders, so I had Prep added to the guest list. Prep joined the dinner with Dr. Menaker, GMan, and traders from the desk at Adrienne's Pizza Bar on Stone Street. I suggested Prep discuss this issue with Dr. Menaker and the boys over pizza and then send me his notes on the working dinner. As expected, Prep sent me an e-mail later that evening outlining the dinner conversation, which was saturated with trading psychology nuggets. Prep wrote: We actually had a great dinner, talked about a handful of topics. The firs"
+  },
+  {
+   "id": "passage-004",
+   "concept": "Explain Position Sizing And How A",
+   "question": "Explain position sizing and how a trader uses it.",
+   "text": "It is not known if his previous success was based on using this method or one similar to it. Floor traders usually profit from the bid-asked spread during active trading periods, although Dennis was also said to hold large positions overnight. It often happens that a good period in the market will encourage you to expand your operation. As Fate would have it, that good period is often followed by a bad one. As Will Rogers said, \"Good judgment comes from experience, and a lot of that comes from bad judgment.\" The basic breakout concept, with the initial position size and stop-loss, was pro- grammed as TSM Turtle, available on the Companion Website. While it does not attempt to duplicate all t"
+  },
+  {
+   "id": "passage-005",
+   "concept": "Describe Trading Journal With An Example",
+   "question": "Describe trading journal with an example of how price behaves around it.",
+   "text": "We must cover pricing models on a level sufficient to work the op- To picture this, assume for a moment a trading system being per- timal f techniques about to be discussed on option prices. Therefore, we formed under constant-contract trading. Each trade taken is taken with will now discuss the Black-Scholes Stock Option Pricing Model (hereaf- only 1 contract. To plot out where we would expect the equity to be X ter, Black-Scholes). This model is named after those who devised it, trades into the future, we simply multiply X by the average trade. Thus, Fischer Black at the University of Chicago and Myron Scholes at if our system has an average trade of $250, and we want to know where M.I.T.,"
+  },
+  {
+   "id": "passage-006",
+   "concept": "How Does Trading Journal Work In",
+   "question": "How does trading journal work in a trade setup?",
+   "text": "For this powerful technique we have to thank the great traders of the last century, who laid the foundations of what we call technical analysis today. Iconic names such as Charles Dow, founder of the Dow Jones, Dow Theory and the Wall Street Journal, and generally referred to as the grandfather of technical analysis. One of Dow's principle beliefs was that volume confirmed trends in price. He maintained that if a price was moving on low volume, then there could be many different reasons. However, when a price move was associated with high or rising volume, then he believed this was a valid move. If the price continued moving in one direction, and with associated supporting volume, then this "
+  },
+  {
+   "id": "passage-007",
+   "concept": "How Does Backtesting Work In A",
+   "question": "How does backtesting work in a trade setup?",
+   "text": "Many traders have forgotten this fact because computerization has made it easy to generate new indicators. Indicators work more like training wheels for learning to ride a bicycle. They are temporary in their capacity to help traders build their skills. They actually limit the evolution of a trader's performance because they provide a disincentive to \"listen\" to the market. Naked Forex goes into detail on how a trading signal that is indicator-based is inferior to what Nekritin and Peters call a \"naked\" signal. Another key insight that the book provides is the importance of knowing one's personality in trading. Trading systems that are based on untested algorithms that are purely technical w"
+  },
+  {
+   "id": "passage-008",
+   "concept": "What Should A Trader Know About",
+   "question": "What should a trader know about market structure before taking a trade?",
+   "text": "The wicks are pretty much the last thing that we use. But right now you want to make sure that you can just read the market structure and be able to identify something that's bullish or bearish based off of that structure. That being said, that is the candlestick charts and the line charts. All right. So at this point in to the video, we are obviously very deep into what trading is, how trading works, and truthfully, the very, very simple concepts on how to read market analysis. Right now you just understand to determine if something is properly bullish or if something is properly bearish. Now we're going to get into top that analysis. We're going to get into area of interest, support and re"
+  },
+  {
+   "id": "passage-009",
+   "concept": "What Is Risk To Reward In",
+   "question": "What is risk to reward in trading? Explain it clearly.",
+   "text": "right now we are in a new position where now the account is up 35 gazillion dollars i'm kidding we're still at the same exact spot still no trades that we have added on to the challenge so we did miss this new added position on usd cat as you guys can see price has actually had a retracement to the area exactly how i anticipated price came back retas destruction level and now it looks like it's having a sell down we literally pulled out right i mean you know we had a little bit more that we could have potentially gotten but you know it's simply not worth it so we got out at the perfect area right before this retracement we're looking to add positions here but the session was not the right se"
+  },
+  {
+   "id": "passage-010",
+   "concept": "What Should A Trader Know About",
+   "question": "What should a trader know about backtesting before taking a trade?",
+   "text": "The performance of the more volatile markets, whether good or bad, will overwhelm the quiet market. In the earlier years of trading, most programs that used futures chose to trade an equal number of contracts. Risk was not the focus, only returns. It is now common to adjust the position sizes, either on entry or dynamically, to maintain a relatively constant exposure to risk, which goes a long way toward correcting the biggest problem in event- driven strategies. Modifying the N N-Day Rule Strategy development platforms, as well as spreadsheets, allow us to take many sim- ple ideas and examine them in great detail, sometimes to excess. We have the ability to backtest the NN-day breakout to f"
+  },
+  {
+   "id": "passage-011",
+   "concept": "What Should A Trader Know About",
+   "question": "What should a trader know about position sizing before taking a trade?",
+   "text": "This is a problem for the individual self-directed trader, but can also be a problem on the institutional scale when new client funds come in. There is a big difference psychologically between risking $10,000 on a position and $100,000, but if they both represent the same percentage of different capital pools and are both the outcome of a 1R trade, it is possible to approach them with a degree of equanimity. The Effect of Position Sizing Evaluating the effectiveness of a position-sizing strategy is difficult because doing so requires a good understanding of probabilities in highly path-dependent situations. It is extremely difficult to build intuition in these scenarios, and it is very easy "
+  },
+  {
+   "id": "passage-012",
+   "concept": "What Should A Trader Know About",
+   "question": "What should a trader know about fair value gap before taking a trade?",
+   "text": "The answers to these questions will depend on your trading style and your chosen approach to the markets. Time Stops Few technical traders get into a position with the plan of the market simply staying at their entry price. (The obvious exception would be option spreads or other derivatives that are short volatility.) The choice to actually enter a trade is usually made because we believe that an imbalance exists in the market and that this imbalance should cause a price movement within a short time period. If this movement does not happen quickly, it often suggests that much of the edge has gone out of the trade, and we are basically flipping a coin. This is why time stops can make sense. T"
+  },
+  {
+   "id": "passage-013",
+   "concept": "Explain Market Structure And How A",
+   "question": "Explain market structure and how a trader uses it.",
+   "text": "We body candlestick closed above this line right here. This becomes the higher high. Whereas the higher low, you get the head of the snake. And then this head of the snake, you start working it backwards. And then at the turning point, that is going to be the higher low. Very easy. I've taught you all this up to this point right now. You know that this is going to be the higher low from this point right here. Cool. You know, if we body candlestick closed below it will go bearish. So this then becomes the lower low. And then this right here becomes then the lower high. You know, if we body candlestick above this, we then go bullish. That right there did not body candlestick. We'll have to go "
+  },
+  {
+   "id": "passage-014",
+   "concept": "What Is Trading Session In Trading",
+   "question": "What is trading session in trading? Explain it clearly.",
+   "text": "But are you going to be in front of the arena knowing that one out of 20 trading days, one guy might just get up and uck or punch the other guy? Probably not, right? You don't want to bet your money on that. Outs of that happening are unlikely. Just whenever it happens, you'll watch the video and it pops up and then usually they'll go back to fighting in just a couple of hours. Is there going to be a time where you're not looking at the markets in the session that it has and moves? Yeah, sure. But that's not that wasn't your time to be watching the market anyways. So Sydney and Tokyo cession are going to be the sessions that you are not going to be trading. You're not going to be interested "
+  },
+  {
+   "id": "passage-015",
+   "concept": "What Should A Trader Know About",
+   "question": "What should a trader know about trading journal before taking a trade?",
+   "text": "THE BAR CHART AND ITS INTERPRETATION BY CHARLES DOW The bar chart, also called the line chart, became known through the theories of Charles H. Dow, who expressed them in the editorials of the Wall Street Journal. Dow first formu- lated his ideas in 1897 when he created the stock averages in order to have a more con- sistent measure of price movement for stock groups. After Dow's death in 1902, William P. Hamilton succeeded him and continued the development of his work into the theory that is known today. Those who have used charts extensively and understand their weak and strong points might be interested in just how far our acceptance has come. In the 1920s, a New York newspaper was reporte"
+  },
+  {
+   "id": "passage-016",
+   "concept": "Describe Order Block With An Example",
+   "question": "Describe order block with an example of how price behaves around it.",
+   "text": "Obviously, if you have something that has been rejected 15 times, I would much rather be interested in something that has been retested at 15 times rather than something that three. Now, the area of interest, the more touches, the better because it means that it has been respected more in the past. Anything less than three touches, it is no longer a valid area of interest. It is not a valid supplying the man zone. It is not a valid order block. Could it be a support level? Sure. Could it be a resistance level? Sure. But it is not a valid area of interest. An area of interest is needed to enter a trade. To enter a trade. You cannot enter a trade if not at the area of interest. Now, if you don"
+  },
+  {
+   "id": "passage-017",
+   "concept": "Describe Risk Management With An Example",
+   "question": "Describe risk management with an example of how price behaves around it.",
+   "text": "Clearly, Kovner's unique synthesis of worldwide fundamental and technical analysis is hardly translatable to the average trader. Nevertheless, there are key elements in Kovner's trading approach that have direct relevance to the more mundane trader. Kovner lists risk management as the key to successful trading; he always decides on an exit point before he puts on a trade. He also stresses the need for evaluating risk on a portfolio basis rather than viewing the risk of each trade independently. This is absolutely critical when one holds positions that are highly correlated, since the overall portfolio risk is likely to be much greater than the trader realizes. One statement by Kovner, which "
+  },
+  {
+   "id": "passage-018",
+   "concept": "Explain Entry And How A Trader",
+   "question": "Explain entry and how a trader uses it.",
+   "text": "C: Exactly how long you hold the trade is a personal decision, but somewhere following C holding becomes a matter of hoping rather than of positioning with a clean, working trade. In this example, the worst outcome should have been scratching the trade, exiting very near the entry price for a small gain or loss. Failure Test Failure by Consolidation Figure 10.24 Another Example of Failure by Consolidation A: The chart in Figure 10.24 shows also another nonstandard entry, but the less-than-perfect outcomes of these trades are probably not due to the quality of the setup patterns. Fossil Inc. (Nasdaq: FOSL) was a fairly illiquid momentum stock during this time period, so it did not trade clean"
+  },
+  {
+   "id": "passage-019",
+   "concept": "What Should A Trader Know About",
+   "question": "What should a trader know about equilibrium before taking a trade?",
+   "text": "(In the spots where highs and lows do not alternate, take the lowest low of the series or the highest high of the series as the anchor point.) If this type of analysis is new to you, it is probably a good idea to draw the structure on a few hundred charts until it becomes somewhat intuitive; eventually you want to be able to glance at a chart and see this structure immediately. Like everything else, it gets easier only with continued practice and familiarity. It is impossible to overstate the importance of this skill. Once the individual swings are delineated, we can start to consider what the market structure actually tells us about the balance of buying and selling pressure in the market. "
+  },
+  {
+   "id": "passage-020",
+   "concept": "What Is Equilibrium In Trading Explain",
+   "question": "What is equilibrium in trading? Explain it clearly.",
+   "text": "Economics 101 tells us that increased demand in a market will lift prices as the market tries to find a new market-clearing price; this description of trend movement is one of the mechanisms through which that adjustment happens. Eventually, higher prices will bring enough sellers into the market that a new, perhaps temporary, equilibrium is achieved. Astute technical traders can usually see clues to this process in the market tape. The most important patterns are: new momentum highs or lows, subsequent trend legs making similar new impulse moves, and the absence of strong countertrend momentum on pullbacks. Climaxes Buy pullbacks following an upward impulse move, or short bounces after stro"
+  },
+  {
+   "id": "passage-021",
+   "concept": "What Should A Trader Know About",
+   "question": "What should a trader know about position sizing before taking a trade?",
+   "text": "If you try to place your initial stops closer than one average bar's range, you are probably working within the noise level and have significantly impaired whatever edge you might have had. %R and Position Sizing Once this initial price movement risk level is known, the question of trading size must also be addressed. There is a large body of literature that deals with the theoretical ideas behind asset allocation and position sizing for individual traders. For the most part we will avoid these discussions and will simply limit discussion here to two points: some practical guidelines I have used with success in my own trading and an illustration of why consistent sizing is important. Many tr"
+  },
+  {
+   "id": "passage-022",
+   "concept": "Explain Trading Psychology And How A",
+   "question": "Explain trading psychology and how a trader uses it.",
+   "text": "If you want to do what you want to do when you want to do it, then trading is not your sport. The market demands your consistent attendance. Unprofessional traders will never execute on the setups taught to them if they are not able to show up prepared and alert and committed to a full day of work every day. First comes the professional trader. Only then can the trader become consistently profitable. And then there was the issue of Prep trading on tilt. Trading on Tilt The most common challenge for the intraday trader is trading on tilt. \"Tilt\" is actually a borrowed poker term in which a player bets aggressively out of emotion and without too much pre-bet analysis. There is so much failure "
+  },
+  {
+   "id": "passage-023",
+   "concept": "What Is Equilibrium In Trading Explain",
+   "question": "What is equilibrium in trading? Explain it clearly.",
+   "text": "Following the sharp price movement, there is a period when volatility declines from its highs, narrowing until a normal volatility level is found and remaining at that level. In the Raytheon reaction to 9/11, the upwards price shock, shown in Figure 3.33 is followed by a volatile, unstable few days and then a steady decline in volatility as some level of equilibrium is found. The Raytheon price reacted opposite to most other stocks because it is a defense contractor, and a terrorist attack implies an increased amount of business from the government. Unless the news that caused the price shock was an error, in which case prices im- mediately move back to levels prior to the news, prices will "
+  },
+  {
+   "id": "passage-024",
+   "concept": "How Does Trading Journal Work In",
+   "question": "How does trading journal work in a trade setup?",
+   "text": "And any time I deviated from a standard setup, I marked this down in my trading journal as an \"impulse trade.\" I kept track of my performance on these, too. After about six months of tracking my impulse trades (wow, this market is going higher; I have to get in), I realized that they were not making me any money and were in fact preventing me from making a living as a trader. Yes, they were fun. But they weren't helping. In working with other traders, I see impulse trading as one of the most common reasons for people getting their heads handed to them. They don't have a plan. They just get long when that feels right, and they get short when that feels right. Or they just get bored. I've lite"
+  },
+  {
+   "id": "passage-025",
+   "concept": "What Should A Trader Know About",
+   "question": "What should a trader know about entry before taking a trade?",
+   "text": "Figure 6.18 Higher Lows into a Resistance Level: Another Form of Prebreakout Accumulation Trigger The actual entry is in the consolidation preceding the breakout. Positioning in this prebreakout base allows us to avoid having to play in the extreme volatility of the breakout itself. As a rule of thumb, entries in consolidations are usually less precise than entries in trends. Conceptually, we would like to buy as close to the bottom of the base as possible, but the most important thing is to get the position on. There are at least three logical entry triggers, each with some potential drawbacks. (These examples are for long trades, but apply, reversed, to shorts as well.) Once the base estab"
+  },
+  {
+   "id": "passage-026",
+   "concept": "Explain Position Sizing And How A",
+   "question": "Explain position sizing and how a trader uses it.",
+   "text": "He does know more about coffee than I do. But the point is, he didn't look at the risk. So the very first rale we live by at Mint is: Never risk more than 1 percent of total equity on any trade. By only risking 1 percent, 1 am indifferent to any individual trade. Keeping your risk small and constant is absolutely critical. For example, one manager I know had a large account that withdrew half the money he was trading. Instead of cutting his position size in half, this manager kept trading the same number of contracts. Eventually, that half of the original money became lOpercent of the money. Risk is a no-fooling-around game; it does not allow for mistakes. If you do not manage the risk, even"
+  },
+  {
+   "id": "passage-027",
+   "concept": "How Does Trading Psychology Work In",
+   "question": "How does trading psychology work in a trade setup?",
+   "text": "For instance, in the case of an agricultural commodity, there will be news stories about how the world is running out of the commodity, probably a story here and there about some blight that will destroy the crop on one continent or another, and what are basically calls for the end of the world. For some reason, no one will notice that farmers just planted three times the acreage that was planted in the previous year—the invisible hand is funny like that. Though the manic uptrend seems like an unstoppable force, something very interesting is about to happen: this unstoppable force is about to meet the immovable object in the form of massive supply coming online. Here is an important lesson f"
+  },
+  {
+   "id": "passage-028",
+   "concept": "Analyse This Setup Gbpusd Already Took",
+   "question": "Analyse this setup: GBPUSD already took out the daily loss limit: two losing trades today totalling -2% of the account. Should I take this trade?",
+   "text": "Verdict: NO TRADE. Reason: Daily loss limit of -2% is hit. Trading stops for today. No revenge trading. Rule: when there is no clear high-probability setup with at least 1:2 risk to reward and a clear invalidation level, the correct trade is no trade. Capital protection comes first."
+  },
+  {
+   "id": "passage-029",
+   "concept": "Explain Position Sizing And How A",
+   "question": "Explain position sizing and how a trader uses it.",
+   "text": "This trader should probably next read Part Four (Chapters 11 and 12) in depth, paying particular attention to the elements of the trader development process. Next, turn to Chapters 6 and 10, which focus on often-misunderstood aspects of risk and position sizing. Two important aspects of the book are missed on this first read: in-depth analysis of market structure and the use of confirming tools in setting up and managing actual trades. These are topics for deeper investigation once the initial material has been assimilated. For the institutional trader, Chapter 1 is also a logical follow-up to a quick read. Next, Chapter 2 would provide a good background and motivation for the entire discipl"
+  },
+  {
+   "id": "passage-030",
+   "concept": "How Does Stop Loss Work In",
+   "question": "How does stop loss work in a trade setup?",
+   "text": "If with your size you could have only lost $200, you were not big enough. Hold for the Real Move Also, you must hold your trades for the real move. It doesn't count if you risk 30 percent of your intraday stop but 10 cents into the move you start getting out of your position. Getting big and selling so early is being a piker. Risk 30 percent of your intraday stop loss and hold for the real move, until there is a Reason2Sell for your swing trades. Trade a Bigger Account So let's say that now you can risk 30 percent of your intraday stop loss and hold for the real move. Next you want to get even bigger. At this point, most incorrectly focus on adding share size. So if 5,000 was your biggest po"
+  },
+  {
+   "id": "passage-031",
+   "concept": "What Is Backtesting In Trading Explain",
+   "question": "What is backtesting in trading? Explain it clearly.",
+   "text": "Another point (which would seem to be obvious) is that your system must actually work and must actually show a profit after all costs are considered. If your system does not show a solid track record in properly done backtests and forward tests, it probably will not work in the market. Also, if you choose to be a discretionary trader, carefully consider why you made that choice. Many discretionary traders avoid the systematic route because of laziness or because they lack the quantitative skills to really understand system development. This is a mistake. Discretionary trading is probably the hardest trading there is; it takes more work, more time, more analysis, more self-reflection, and mor"
+  },
+  {
+   "id": "passage-032",
+   "concept": "How Does Market Structure Work In",
+   "question": "How does market structure work in a trade setup?",
+   "text": "So then how do you actually make money if you're not involved? You make money by entering the right trade at the right spot and you let it ride. You make money while the market moves. You don't make money by getting involved into the market. Two very, very big, they're two completely different things and the quicker you understand that, the quicker you're going to make money in trade. You don't make money in trading by getting involved. You make money in trading by getting involved at the right time at the right place and let the market move. Let the market do its thing. Let it create the market structure. Let it go up, let it go down, whatever you do with it. And that's when you make the mo"
+  },
+  {
+   "id": "passage-033",
+   "concept": "Describe Trading Journal With An Example",
+   "question": "Describe trading journal with an example of how price behaves around it.",
+   "text": "But a greater number of periods also increases the number of calculations, and this number increases exponentially. Given the tradeoff between accuracy and speed, a common choice is often somewhere between 50 and 100 periods. The accuracy of a binomial calculation can be further increased by taking the average value generated by two periods, sometimes referred to as half-steps . For example, the 9-period tree overvalues the 100 call by about 0.07 (Black-Scholes value – binomial value = –0.07), whereas the 10-period tree undervalues the call by about 0.09. If we take the average of the 9- and 10-period values (a 9½-period value), the option is undervalued by only 0.01. The results of this ave"
+  },
+  {
+   "id": "passage-034",
+   "concept": "Describe Trading Psychology With An Example",
+   "question": "Describe trading psychology with an example of how price behaves around it.",
+   "text": "I got stuck in that situation for about ten months. To find out the solution, I started to learn stuff in psychology. I realized that it might have something to do with my mindset. I read the famous book by Mark Douglas, The Disciplined Trader, but could not digest it well. It didn't feel right for me. However, I found inspiration in Seven Habits of Highly Effective People. It told me that our reality actually depends on our paradigm of the \"real world.\" It's a personalized interpretation. I sat down and reviewed my paradigm of trading, and found it pretty ugly. A frightened lonely rookie soldier was thrown into a battle field with only a knife in hand. (This is also the image the mass media"
+  },
+  {
+   "id": "passage-035",
+   "concept": "What Is Fair Value Gap In",
+   "question": "What is fair value gap in trading? Explain it clearly.",
+   "text": "Right, and even if the dentists are still there, they are trading one-lots, which is a meaningless position when the fund managers are trading a thousand at a clip. Now you almost have to be contrary. You have to ask, \"Isn't it true that all my fellow professional traders are already in, so who is left to buy?\" You didn't have to worry about that before, because there was always somebody left to buy—the people who were getting the information or reacting slower. Now, everybody is just as decisive, just as fast. Are the markets more prone to false breakouts now? Yes, much more. Are trend-following systems then doomed to mediocrity? I believe so. I believe that the era of trend following is ov"
+  },
+  {
+   "id": "passage-036",
+   "concept": "How Does Market Structure Work In",
+   "question": "How does market structure work in a trade setup?",
+   "text": "How can I actually read and understand the market? So I'm going to be teaching you guys right now how to read the candlesticks, how to read these patterns? How do I identify if something is bullish or bearish? How to do a proper top down analysis? What is market structure? Just everything when it comes to this market that I'm going to be showing you guys right now. So this is where things are going to start getting serious because once I actually teach you how market structure works, then I'm going to teach you the strategy on how you can actually execute the trades on this market. So if there's a moment to pay attention and to be locked in and to actually be focused and be ready to write do"
+  },
+  {
+   "id": "passage-037",
+   "concept": "How Does Fair Value Gap Work",
+   "question": "How does fair value gap work in a trade setup?",
+   "text": "When stock options were introduced in the United States, trading in expiring contracts ended at the close of business on the third Friday of the month. However, many derivative strategies require carrying an offsetting stock position to expiration, at which time the stock position is liquidated. Consequently, stock exchanges found that as the close of trading approached on expiration Friday, they were faced with large orders to buy or sell stock. These large orders often had the effect of disrupting trading or distorting prices at expiration. To alleviate the problem of large order imbalances at expiration, some derivative exchanges, working with the stock exchanges on which the underlying s"
+  },
+  {
+   "id": "passage-038",
+   "concept": "Describe Trading Journal With An Example",
+   "question": "Describe trading journal with an example of how price behaves around it.",
+   "text": "The Logical Trader: Applying a Method to the Madness. Hoboken, NJ: John Wiley & Sons, 2002. Grossman, S., and J. Stiglitz. \"On the Impossibility of Informationally Efficient Markets.\" American Economic Review 70 (1980): 393–408. Harris, Larry. Trading and Exchanges: Market Microstructure for Practitioners. New York: Oxford University Press, 2002. Hintze, Jerry L., and Ray D. Nelson. \"Violin Plots: A Box Plot-Density Trace Synergism.\" American Statistician 52, no. 2 (1998): 181–184. Jung, C. G. Psychology and Alchemy . Vol. 12 of Collected Works of C. G. Jung . Princeton, NJ: Princeton University Press, 1980. Kelly, J. L., Jr. \"A New Interpretation of Information Rate.\" Bell System Technical "
+  },
+  {
+   "id": "passage-039",
+   "concept": "What Is Equilibrium In Trading Explain",
+   "question": "What is equilibrium in trading? Explain it clearly.",
+   "text": "We get into pullback trades, such as the one in Figure 10.18 , under the assumption that the pressure driving the trend will continue after the pause that creates the pullback. If this assumption is incorrect, the market may simply go flat after the trade is entered, without a significant move up or down. This is strong evidence that the market has temporarily found equilibrium and that whatever edge there might have been in the trade is now gone. Figure 10.18 A Pullback in Live Cattle Futures Goes Flat A: This bar offers an excellent entry into a pullback in a strong downtrend. After a strong down bar, the market consolidated with an inside day (a day which has a lower high and higher low t"
+  },
+  {
+   "id": "passage-040",
+   "concept": "Explain Risk Management And How A",
+   "question": "Explain risk management and how a trader uses it.",
+   "text": "Once the extreme period has passed, which can be deter- mined by a drop in volatility, the trends can be reinitialized at the new price levels and follow the new price direction. GAMBLING TECHNIQUES—THE THEORY OF RUNS The application of gambling theory to highly leveraged or short-term trading satisfies two important conditions. First, it presumes no statistical advantage in the occurrence of profits and losses but concerns itself instead with the probable patterns. Viewed sim- ply as an up or down price move, or a trading profit or loss, each daily change could be treated as an occurrence of red or black in roulette. Second, gambling theory stresses money management under adverse conditions"
+  },
+  {
+   "id": "passage-041",
+   "concept": "What Should A Trader Know About",
+   "question": "What should a trader know about entry before taking a trade?",
+   "text": "Note that the MACD registered a significant new low, relative to its recent history, on this thrust. Figure 10.31 A Sell Anti in Baidu Inc. (Nasdaq: BIDU) Entry C: The actual entry would have been somewhere around C or the bars following, executing the plan of shorting intraday breakdowns or perhaps simply shorting below the previous day's low. Stop Only the near stop is shown in this example, though a much farther stop, above the extreme of the trend high, is also possible. Figure 10.32 A Clean, Sharp Breakdown out of a Sell Anti D: Whether this bar in Figure 10.32 or a preceding bar was the entry, the initial target was probably hit on the bar following D. Book partial profits here, and lo"
+  },
+  {
+   "id": "passage-042",
+   "concept": "What Is Risk To Reward In",
+   "question": "What is risk to reward in trading? Explain it clearly.",
+   "text": "You can get started with a couple hundred bucks, maybe a couple thousand bucks. And that is going to lead you to have returns equally to what you invest. It is all based off of risk to reward. If you risk a hundred bucks, you're going to make a couple hundred bucks. If you risk a couple thousand bucks, you're going to make a couple thousand bucks. You're not going to turn a one single handedly hundred dollar bill or a couple hundred dollar bills into a quantillion. That's not going to happen. Can you multiply it and scale it over time with proper risk management? Yes. But you don't need a large amount of money to get involved. And people have this conception as well as as soon as they put th"
+  },
+  {
+   "id": "passage-043",
+   "concept": "Describe Liquidity With An Example Of",
+   "question": "Describe liquidity with an example of how price behaves around it.",
+   "text": "Marketable limit orders may well clear liquidity and result in slippage up to the limit price, but they avoid the possibility of a very large adverse fill with the trade-off that a marketable limit order may not be filled at all. If the order scares the market and sends price moving without completely filling the order, the remainder will continue to work as a limit order at the limit price. Perhaps the only time you may want to consider an outright market order is as a stop loss on a position, when you really want out at whatever cost. Otherwise, make the marketable limit order your standard tool. Most traders, especially shorter-term traders for whom the spread represents a greater portion"
+  },
+  {
+   "id": "passage-044",
+   "concept": "What Should A Trader Know About",
+   "question": "What should a trader know about position sizing before taking a trade?",
+   "text": "Assuming both traders trade consistently, the trader using a tight stop and the trader using the wider stop will have approximately the same expected payoff over a large number of trades. (There is an important lesson there.) In addition, the trader using the very tight stop with the plan to reenter will incur multiple transaction costs (including paying the spread, which is not trivial in some markets or time frames) and runs the ultimate risk of not having the position on when the market finally does make the move. For traders using very tight stops, position sizing is a serious problem. How many entries will it take until they finally catch the trade? Two? Five? More? Each one of these at"
+  },
+  {
+   "id": "passage-045",
+   "concept": "What Is Confirmation In Trading Explain",
+   "question": "What is confirmation in trading? Explain it clearly.",
+   "text": "I tallied the 5-day average volume surrounding each bottom (2 days before to 2 days after the lowest low) and compared it to the average of the opposite bottom. The best performance came when the left bot- tom showed heavier volume than the right bottom. Trading Tactics Table 13.8 shows trading tactics. Measure rule. Use the measure rule to compute a target price. In a bull market, prices hit the target 66% of the time, but just 48% of the time in a bear market. To find the target, subtract the lowest low in whichever bottom is lower from the highest high between the two bottoms. Add the difference to the high- est high. The result is the minimum price move to expect. For example, look at Fi"
+  },
+  {
+   "id": "passage-046",
+   "concept": "What Should A Trader Know About",
+   "question": "What should a trader know about entry before taking a trade?",
+   "text": "And if you were just to be watching the market live, you could probably avoid a loss because price can come very strong into this area and within the same candlestick or within the same minute, go straight to your stop loss. And just because you entered it off of a specific zone, you simply got stopped out. But if you were probably watching the market live, as it was having that deeper tracement, you'd probably be like, you know what, I'm going to wait for this momentum to slow down a little bit to see if I can get a better entry. And then there you can potentially avoid a loss or even get a better entry all the way down here. Instead of using these pending order limits that basically execut"
+  },
+  {
+   "id": "passage-047",
+   "concept": "How Does Trend Work In A",
+   "question": "How does trend work in a trade setup?",
+   "text": "Actually, on the complete contrary, I want the market to be moving up very aggressively. And I want to buy with that market. The trend is your friend. I've had that quote on my desk, I think for seven years. The trend is your friend. I am not here to create a trend. I'm not here to break a trend. I'm here to trade with the trend. What do you think is easier? To swim against the current or with it? And here in trading, you're here to swim with the current. At no point are we ever trying to predict something when it hits all the way at the bottom and then we buy or something when it hits all the way at the top and then we sell. We trade with the trends. And another one of the biggest misconcep"
+  },
+  {
+   "id": "passage-048",
+   "concept": "How Does Position Sizing Work In",
+   "question": "How does position sizing work in a trade setup?",
+   "text": "That's a sure sign of disaster. God is not a market manipulator. I knew a trader once who thought he was. He went broke-the trader, I mean. ==== I assume this sensitivity to trading too large or letting losses get out of line is one of the ingredients that has made you successful. ==== Absolutely. Magnitude of losses and profits is purely a matter of position size. Controlling position size is indispensable to success. Of all the traits necessary to trade successfully, this factor is the most undervalued. As soon as you mention position size, you also bring up the topic of greed. Why did the trader I just mentioned hold a huge position backed up by only $25,000 he couldn't afford to lose? I "
+  },
+  {
+   "id": "passage-049",
+   "concept": "Describe Backtesting With An Example Of",
+   "question": "Describe backtesting with an example of how price behaves around it.",
+   "text": "Having found the four 1-day-ahead forecasts, an index can be created that gives one weight w1 to the price forecast and the remaining weights, 1 − w1, to a combination of the other three factors. This assumes that price is the most important predictor of price. Then Forecast index = w1Pf + (1 − w1) × (w2Vf + w3Of + w4OBVf ) This formula can be backtested for values of w1, w2, w3, and w4 where ∑ w = 1. The final index can be used instead of price for determining the trend. It will still require a moving average, or some smoothed line, to signal new uptrends and downtrends; however, the results, if successful, should be more reliable than using only price. One advantage of testing the weightin"
+  },
+  {
+   "id": "passage-050",
+   "concept": "How Does Trading Journal Work In",
+   "question": "How does trading journal work in a trade setup?",
+   "text": "Why are you trading feelers when you aren't making money in stocks you are watching more closely? The way you go from losing to positive is to watch a smaller number of stocks more closely and find the very best entries for those stocks...like the MAT into the close that you mentioned. I am harming your progress if I don't bench you tomorrow. You have to follow rules to progress. You have to cut bad streaks. You have to make changes when you are going badly so that under no circumstances will you be positive the next few trading sessions. Do not trade more than six stocks going forward. Prep: Bella, I understand what you are saying. Maybe I do need to be benched, but to say that there is a l"
+  },
+  {
+   "id": "passage-051",
+   "concept": "Explain Liquidity And How A Trader",
+   "question": "Explain liquidity and how a trader uses it.",
+   "text": "A trader with a positive gamma is always adjusting against the trend of the underlying market. If a trader prefers to trade with the trend or against the trend, he should choose a strategy and an adjustment process that are appropriate to his preference. A trader who prefers to trade with the trend can choose a strategy with a positive gamma together with less frequent adjustments or a strategy with a negative gamma with more frequent adjustments. A trader who prefers to trade against the trend can choose a strategy with a negative gamma together with less frequent adjustments or a strategy with a positive gamma with more frequent adjustments. The purely theoretical trader will not have to w"
+  },
+  {
+   "id": "passage-052",
+   "concept": "What Should A Trader Know About",
+   "question": "What should a trader know about drawdown before taking a trade?",
+   "text": "If you do decide to test your trading system before jumping into the action phase, congratulations, you are a member of the cautious minority of traders. This is the exciting phase because you're able to put your trading system to the test. You may not have decided to test your trading system before moving into the action phase. In fact, only a small percentage of traders do test a trading system before moving into the action phase. This action phase is punctuated by excitement. It is exciting to trade a new system, not knowing what may happen. You may find that the trading system does well for an extended period of time. Perhaps you find that optimism abounds. However, at some stage things "
+  },
+  {
+   "id": "passage-053",
+   "concept": "Describe Liquidity With An Example Of",
+   "question": "Describe liquidity with an example of how price behaves around it.",
+   "text": "Immediate Satisfaction The logical extension of all of these factors, and one of the reasons that certain personality types are drawn to this kind of trading, is that the breakout trader should receive immediate feedback on whether the trade is right or wrong. As always, immediate must be taken in context. If trading intraday, then confirmation should come within seconds, but a trader trading on the weekly time frame might demand some confirmation of the trade within a few days. Immediate satisfaction does not mean an instant win, and it does not mean an easy trade. A very short-term trader might pay $20.15 for a breakout, only to see the stock trade to $20.30 in the next few seconds and imm"
+  },
+  {
+   "id": "passage-054",
+   "concept": "What Is Risk Management In Trading",
+   "question": "What is risk management in trading? Explain it clearly.",
+   "text": "==== If you were starting out again, what would you do differently? ==== I would concentrate more on money management. To my regret, it was something that I ignored in my early years. Ironically, even though money management is more important than the price model, mathemat- ically, it's the more tractable problem. ==== Is there anything unique about your approach to money management? ==== One drawback to many money management schemes is that they are wedded to the assumption of a logarithmic utility function. Essentially, this model assumes that the increase in people's utility for additional wealth remains constant for equal percentage increases in wealth. The problem with this model is tha"
+  },
+  {
+   "id": "passage-055",
+   "concept": "What Should A Trader Know About",
+   "question": "What should a trader know about risk management before taking a trade?",
+   "text": "I hope that you will seek to apply the tools for any markets, not just the stock markets. However, we must marry mod- finding the optimal f parametrically in other fields where there are such ern portfolio theory (which gives us optimal weights) with the notion of environments, for numerous different distributions, not just for trading optimal quantity (optimal f) to arrive at a truly optimal portfolio. It is the markets. this truly optimal portfolio that can and should be used by traders in any For years the trading community has discussed the broad concept of markets, including the stock markets. \"money management.\" Yet by and large, money management has been In a nonleveraged situation, s"
+  },
+  {
+   "id": "passage-056",
+   "concept": "Describe Stop Loss With An Example",
+   "question": "Describe stop loss with an example of how price behaves around it.",
+   "text": "Right here, you can see your exact stop loss once again, to the bottom left corner of this pop up tab, you can then see your take profit, the time and the swap. The swap is the cost for you holding the position over nights or over the weekend. And the fee of that would just pop up there. So you have an idea on how much actual profit you are in this position. So at this very moment, once you enter a trade, you pretty much just have to set and forget and let the trade do its thing. You either let the trade hit your stop loss or let the trade hit your take profit. Now later on into this video, when I'm going to actually teach you a strategy and how you actually execute these trades at the right"
+  },
+  {
+   "id": "passage-057",
+   "concept": "What Should A Trader Know About",
+   "question": "What should a trader know about equilibrium before taking a trade?",
+   "text": "In the same way that some stocks will trade at price/earnings ratios far above any rational assessment of business prospects in the near future, commodity prices can be pushed to extremes by crowd psychology without regard to value. Traders, looking for a place to sell an unreasonably high price, target the previous point where prices failed. Although a classic double top is thought to peak at exactly the same price, selling in anticipation of the test of the top may cause the second peak to be lower than the first. Figure 3.25 shows one type of double top in crude oil. While some double tops are two sharp peaks, this one looks as though it was gathering energy. It penetrated slightly above "
+  },
+  {
+   "id": "passage-058",
+   "concept": "Explain Position Sizing And How A",
+   "question": "Explain position sizing and how a trader uses it.",
+   "text": "Stop There are two separate parts in the life cycle of this trade, requiring two separate approaches to trade management. The trade entry, by definition, is early. We are anticipating a breakout that may or may not happen, so when do we exit if the planned-for breakout does not develop? One simple strategy might be to put a stop below the lowest point reached while the market was in the base, with the plan that if you are stopped out on a temporary drop you probably must reenter the trade. Another approach is to set a much wider stop for the purposes of position sizing and risk management (see Chapter 8), with the idea to stop out before the level is reached if developing price action contra"
+  },
+  {
+   "id": "passage-059",
+   "concept": "How Does Drawdown Work In A",
+   "question": "How does drawdown work in a trade setup?",
+   "text": "folio composed of one stock, our best diversification is obtained if we Many people have the mistaken impression that drawdown can be choose another stock such that the correlation between the two stock completely eliminated if they diversify effectively enough. To an extent prices is as low as possible. The net result would be that the portfolio, as this is true, in that drawdowns can be buffered through effective diversi- a whole (composed of these two stocks with negative correlation), fication, but they can never be completely eliminated. Do not be de- would have less variation in price than either one of the stocks alone. luded. No matter how good the systems employed are, no matter how"
+  },
+  {
+   "id": "passage-060",
+   "concept": "Explain Market Structure And How A",
+   "question": "Explain market structure and how a trader uses it.",
+   "text": "Now in order for you to make it to 3rd Street, from 2nd Street, you have to go through 1st Street and then you make it to 3rd Street because obviously there was some trees here in the middle. There was a lake. There's a big building here. You can't just go from 2nd Street straight to 3rd Street. You need to go around the buildings and then you make it to 3rd Street. Cool, right? Pretty easy, pretty self-explanatory. Now this market is bullish because of this higher high and because of this higher low. As long as we remain inside of this market structure inside of this higher low and this higher high, this market will remain bullish. This market is bullish no matter what as long as we are ins"
+  },
+  {
+   "id": "passage-061",
+   "concept": "What Is Trading Session In Trading",
+   "question": "What is trading session in trading? Explain it clearly.",
+   "text": "And then once New York session kicks in, it just adds more fuel to the fire, which ignites it even more and gives it more of a movement. And then typically right around the ending of London session, halfway through New York session, the market starts to slow down again. And then things start to just not get any volatility. The market takes a break for a couple of hours. And then the pattern repeats itself. This will repeat itself from Monday to Friday every single day. Now, the key point here that you need to understand is that there is realistically only a window that you need to be involved into the market. You can only get involved in the market from one in the morning all the way up to a"
+  },
+  {
+   "id": "passage-062",
+   "concept": "How Does Confirmation Work In A",
+   "question": "How does confirmation work in a trade setup?",
+   "text": "The highest high, marked on the figure by point A, is 31.09. Add the difference, 3.52, to the confirmation point, or the highest high between the two bottoms (that is, 31.09 + 3.52). Again, the highest high is point A. The result, 34.61, is the expected minimum target. You can see in the chart that prices meet the target in late December. A few days after meeting the target, prices momentarily descend before resuming their climb. During mid-April, the stock reaches its ultimate high price of 40.26 before declining. After you locate a potential double bottom, review the selection guide- lines before placing a trade. Figure 14.6 shows a declining price trend leading to the first bottom. The ri"
+  },
+  {
+   "id": "passage-063",
+   "concept": "How Does Risk Management Work In",
+   "question": "How does risk management work in a trade setup?",
+   "text": "There is no recovery if you hang on stubbornly to a losing position until it has consumed most of the money you have set aside for trading, as you will have no capital left to try again. On the other hand, a series of small losses can be recouped with one good gain. This is not to say that such stop orders always work without a hitch. Mar- kets can be perverse. Prices have been known to back down, touch off waiting sell stops, and immediately take off on an extended rally. As we have said before, technical analysis deals with probabilities, not certainties. 134 MONEY MANAGEMENT FOR SPECULATORS Other Money Management Guidelines Successful futures speculators generally adhere to certain other "
+  },
+  {
+   "id": "passage-064",
+   "concept": "How Does Trend Work In A",
+   "question": "How does trend work in a trade setup?",
+   "text": "Tweet from a retail trader: \"@mikebellafiore advice on how to hold my winners longer?\" Lots and lots of these tweets have come my way. Okay, be honest, how many times have you beat yourself up over selling too early? It's alright; by the end of this book, we will help you with this. So we have an issue we need to discuss: holding your trades for the real move. Generally, traders have not taken the time to understand what I call a Move2Move trade from a Trade2Hold. That is, is this a very short-term trade, a Move2Move trade? Or is this a Trend Trend Trade, Trade2Hold, where we are trying to capture the real move? First, you must answer what you expected out of the trade before you can determi"
+  },
+  {
+   "id": "passage-065",
+   "concept": "Explain Market Structure And How A",
+   "question": "Explain market structure and how a trader uses it.",
+   "text": "Something like that is now confirming that we have body candlestick closed below the higher low. And now we are bearish. So as soon as this singular candlestick right here, body candlestick closed below this structure point, we are bearish. So I know I kind of sneak that in there and I set it a lot throughout the whole entire part of us speaking about market structure. But this market could have been creating a wick. This market could have wicked into this side. And let's say, for example, right now, we are on the four hour time frame, right? It's the four hour time frame. There's still two hours left in this candlestick. And this candlestick has is below this higher low, right? It hasn't cl"
+  },
+  {
+   "id": "passage-066",
+   "concept": "What Should A Trader Know About",
+   "question": "What should a trader know about liquidity before taking a trade?",
+   "text": "Eventually, there is a failure of liquidity on one side, and the market makes a sudden, large movement in one direction. Perhaps this movement is in response to new information coming into the market, or it can simply be a result of a random price movement setting off further movement in the same direction. No matter the reason behind the movement, in theoretical terms, the motive force has, at least temporarily, overcome the resistive force. In the parlance of technical analysis, this type of sharp movement is called an impulse move or a momentum move . From this point, there are basically two options. In many cases, the resistive force is quickly able to overcome the motive force, and the "
+  },
+  {
+   "id": "passage-067",
+   "concept": "Describe Trend With An Example Of",
+   "question": "Describe trend with an example of how price behaves around it.",
+   "text": "And we're not ready into the trade into quite some time. So for now, we will completely disregard all of these time frames and what an entry signal is. And our only focus for right now is going to be the trend. And first identify the trend, we need to do a top down analysis and that is with these three time frames, the weekly, the daily and the four hour. Now the way to do top down analysis is to identify the structure on these three time frames to identify trend. So it's very simple. The way for us to do a top down analysis is to identify the structure on these three time frames to identify the trend. Exactly what we've done right now. Perfect example is we can go right now to SPX 500, for "
+  },
+  {
+   "id": "passage-068",
+   "concept": "How Does Trading Journal Work In",
+   "question": "How does trading journal work in a trade setup?",
+   "text": "Dollar (USD) daily chart bearish big belt profit target sell stop, placement bearish kangaroo tail, printing bullish big-shadow trade, buy stop entry bullish candlestick bullish kangaroo tail bullish trendy kangaroo, stop loss placement decline double-bottom formation, creation downtrend fake-out kangaroo tail uptrend last kiss, market trending MACD buy signal moolah trade trendy kangaroo appearance candlestick, appearance uptrend, market pause wammie trade set-up zone importance presence U.S. Dollar (USD) four-hour chart bearish big belt bearish big shadow, profit target bearish kangaroo tail, failure big shadow breakout trade bullish kangaroo tail, profit target placement candlestick, bear"
+  },
+  {
+   "id": "passage-069",
+   "concept": "Explain Equilibrium And How A Trader",
+   "question": "Explain equilibrium and how a trader uses it.",
+   "text": "Because of its fundamen- tal changes, silver prices inverted for the first time in 1997. The nonferrous metals, traded on the London Metals Exchange (LME) are all used in housing and may move together based on the general outlook on the economy. • Foreign exchange rates are dependent on the prevailing economic outlook for the specific country, net of inflation, and often related to their balance of trade. A sta- ble economy will show nearly unchanged forward rates; a weakening economy will cause the deferred contracts to be discounted. Prices tend to become more volatile as they move away from equilibrium, whether higher or lower. Countries prefer to see their exchange rates change slowly. A"
+  },
+  {
+   "id": "passage-070",
+   "concept": "Describe Trading Journal With An Example",
+   "question": "Describe trading journal with an example of how price behaves around it.",
+   "text": "For example, a head-and-shoulders top formation is defined in terms of the most recent five local maxima and minima in the smoothed series, E1, E2, E3, E4, and E5. In the definitions of the tops which follow, E1, E3, and E5 are maxima and E2 and E3 are minima; for the bottom formations, which are not shown, E1, E3, and E5 are minima and E2 and E3 are maxima. Head-and-Shoulders Top E3 > E1, E3 > E5 E1 and E5 are within 1.5% of their average E2 and E4 are within 1.5% of their average Broadening Top E1 < E3 < E5 E2 > E4 15 Andrew W. Lo, Harry Mamaysky, and Jiang Wang, \"Foundations of Technical Analysis: Compu- tational Algorithms, Statistical Inference, and Empirical Implementation,\" Journal of"
+  },
+  {
+   "id": "passage-071",
+   "concept": "What Should A Trader Know About",
+   "question": "What should a trader know about backtesting before taking a trade?",
+   "text": "economic data and weekly energy inventories, may add a level of robustness to the results but are less convenient to obtain and less timely. Diversification Not all traders are interested in diversification, which tends to reduce returns at the same time that it limits risk. Concentrating all of your resources on a single market that you understand may produce a specialized approach and much better results than using a more generalized technique over more markets. Diversification may be gained by trading two or more unique strategies applied to the same market, instead of one strategy used on a broad set of markets. Trade Selection Although a trading system produces signals regularly, it is "
+  },
+  {
+   "id": "passage-072",
+   "concept": "How Does Confirmation Work In A",
+   "question": "How does confirmation work in a trade setup?",
+   "text": "Check others in the industry. If other stocks in the same industry are showing weakness (moving down or forming bearish chart patterns), then con- sider selling your stock. You might even want to sell before the breakout, but in a bull market, that may leave profits on the table when the price recovers before confirmation. In a bear market, it is a safer bet. Remember, you never go broke taking a profit. Sample Trade Figure 18.6 shows a sample trade in an Adam & Eve double top and serves as a tutorial for using progressive stops to protect profits. The Adam & Eve top is a good example of an AEDT. The Adam top is narrow and composed of a one-day price spike. Eve is wider and more rounded look"
+  },
+  {
+   "id": "passage-073",
+   "concept": "What Is Take Profit In Trading",
+   "question": "What is take profit in trading? Explain it clearly.",
+   "text": "So for now then that's crazy. You guys see this right here. These are notes from 2022 that I put here on trading view monthly bullish on June 20. So that is literally three years ago. Jesus. I've been doing this for a long fucking time. And some people on their first week, they want to quit. Isn't that crazy? USD CAD. Look at that round of applause, ladies and gentlemen, a round of applause. USD CAD wick the south and flew to take profit for a one to four. Wow. We got fucking diddied. Diddied straight diddle the fuck out of this here. I can't believe it. I'm totally lying. I totally believe it. I saw it. I saw it. I didn't see it coming. But it is what it is. As soon as I got wicked out, I'm"
+  },
+  {
+   "id": "passage-074",
+   "concept": "What Should A Trader Know About",
+   "question": "What should a trader know about equilibrium before taking a trade?",
+   "text": "The presence of a trend suggests an imbalance of buying and selling pressure; it is this imbalance that actually drives the price change of the trend, and the trend will eventually end when the market finds equilibrium at a new price level. It is extremely important to be able to read the trend structure and to know what patterns support a continued imbalance or what patterns indicate that the trend might be coming to an end. Using Indicators This section will also use the indicators that I have found most useful in actual trading: modified Keltner channels set 2.25 multiples of the Average True Range (ATR) around a 20-period exponential moving average, and a modified moving average converge"
+  },
+  {
+   "id": "passage-075",
+   "concept": "How Does Liquidity Work In A",
+   "question": "How does liquidity work in a trade setup?",
+   "text": "One day, this trader's clerk on the floor calls and says, \"Listen, the talk is that tomorrow [a day on which the liquidity was expected to be substantially below normal because of a holiday affecting the cash market] they're going to gun for the stops above the market.\" At that point, the stops were relatively close-about 40 or 50 ticks higher. The next day, this trader's plan is to sell the market heavily once the stops are hit, because he believes such a rally would be artificial and that the market would be vulnerable to a subsequent sell-off. During the morning, the market trades sideways and nothing happens. Then around 1 P.M., prices start to move-down. ==== You did say that the stops "
+  },
+  {
+   "id": "passage-076",
+   "concept": "What Should A Trader Know About",
+   "question": "What should a trader know about market structure before taking a trade?",
+   "text": "Then you need to turn back into first street north and then on north street first, then you actually make it to the third street. So from you to go from this street to this street, you need to follow the ways of the road. There is no difference in between that example and then this market structure. This market structure, in order to forget, in order from it to get, let's say to this point, to this point, you need to follow the road in order for the market to get there. Now, this is going to be crucial to you to understand how the market actually works, Heidi. How to determine if it's bullish or bearish. Now I'm not saying, for example, right now, that the live price needs to, in order for i"
+  },
+  {
+   "id": "passage-077",
+   "concept": "Explain Premium And Discount And How",
+   "question": "Explain premium and discount and how a trader uses it.",
+   "text": "Alright guys, so in this video, we are going to learn about premium/discount zones. What is a premium and a discount zone? So I am going to give you an example. Let's say that you want to buy a house, right? And the prices are very high, okay? But you know that the prices are going to be lower in the future. So are you going to buy the house at a very high price or you are going to wait for price to lower down and then you buy? Of course, you are going to wait for price to lower so that you can buy it at a discount. That makes sense. Similarly, whenever we want to go long, we should always be buying at a discounted zone. Now, how do we find a discounted or a premium zone? Now, let me give yo"
+  },
+  {
+   "id": "passage-078",
+   "concept": "What Should A Trader Know About",
+   "question": "What should a trader know about candlestick before taking a trade?",
+   "text": "And if we start doing the little trusty move, for me personally, if I were to be a snake, this right here, just in the little bump on the road, this is just a little bump in the road. But this right here is a very significant turn. There was probably something very sharp, very important there. So I would put the lower high at that structure point right there. You always want to place your lower high and your lower low at the points where there is a significant move just like this one, something that is very obvious that the market had a reaction from like this, from this, to this, to this, to this. These smaller points right here aren't really as significant as structure points for me. Neith"
+  },
+  {
+   "id": "passage-079",
+   "concept": "Describe Liquidity With An Example Of",
+   "question": "Describe liquidity with an example of how price behaves around it.",
+   "text": "Many of these firms are happy to scrape out a few incremental basis points on a relative basis, and they do so through a number of specialized strategies. This is probably not how you intend to trade. You probably cannot compete with large institutions on fundamental work. You probably cannot compete with HFTs and automated trading programs on speed, nor can you compete with the quant firms that hire armies of PhDs to scour every conceivable relationship between markets. This is all true, but you also do not have the same restrictions that many of these firms do: you are not mandated to have any specific exposures. In most markets, you will likely experience few, if any, liquidity or size is"
+  },
+  {
+   "id": "passage-080",
+   "concept": "What Should A Trader Know About",
+   "question": "What should a trader know about liquidity before taking a trade?",
+   "text": "We refer to the difference between the intended price and the actual execution price as slippage, and it is a serious cost in some markets. Very large market orders will eat through a significant amount of the liquidity in the book, sometimes moving prices significantly. A market maker's biggest fear is running into an informed trader who executes a large order in the market, placing the market maker, by definition, on the other side of that order. Market-making algorithms monitor the way orders are hitting the bids and offers, and they identify large market orders taking a lot of liquidity as potentially informed traders. To protect themselves, the market makers then widen spreads and step "
+  },
+  {
+   "id": "passage-081",
+   "concept": "Explain Market Structure And How A",
+   "question": "Explain market structure and how a trader uses it.",
+   "text": "It is also worth noting that there is no law that says second-order pivot highs and lows have to alternate; it is possible to have three second-order pivot highs or lows in a row. If you are going to use this concept systematically, make sure your rules plan for this situation. FIGURE 1.4 Second-Order Pivots (Marked with Arrows) Define More Important Market Structure Predictably, this concept can be extended on many levels, but in actual practice, most of our focus is on third-order pivots, which usually mark major inflections (see Figure 1.5 ). Almost without exception, a trader who could identify these third-order pivots in advance would have nearly perfect entries on both sides of the mar"
+  },
+  {
+   "id": "passage-082",
+   "concept": "How Does Liquidity Work In A",
+   "question": "How does liquidity work in a trade setup?",
+   "text": "If you're going to invest like a fund manager, why not just give your money to a fund manager? This will achieve essentially the same result without the work. Better yet, why not just invest in stock market index funds, which beat most fund managers? The fact is that to outpace their peers, most big fund managers need to learn how to invest less like fund managers and more like superperformance traders. Most big funds are doomed to medi- ocrity by design. Individuals, however, have a big advantage over these institutional investors. Contrary to what many believe, a professional money manager has no advantage over an individual investor. Many big institutions utilize ﬂawed principles that are"
+  },
+  {
+   "id": "passage-083",
+   "concept": "Explain Risk To Reward And How",
+   "question": "Explain risk to reward and how a trader uses it.",
+   "text": "Just 100%, 200%, no big deal. But if you apply this percentage, going from 100 to 400, it's far more of a strong base to then take the 400 to 3200, for example. Because if I were just to have 200 bucks, and then I just apply the same exact one to two risk to reward, it's taking 200 to then 400 bucks. So you just wasted a whole week trying to do what you could have done in one simple week by simply continuing to either hold the position or have bigger take profits on the original trade that you're taking. So I always attempted to have every single trade set up, always be a minimum of a one to two risk to reward. This is always going to be the minimum of every single trade that I'm going to ta"
+  },
+  {
+   "id": "passage-084",
+   "concept": "Describe Risk To Reward With An",
+   "question": "Describe risk to reward with an example of how price behaves around it.",
+   "text": "But for now, all you want to know is what are discounted and premium zones, alright? So for price to be considered in a premium area, you should be waiting for the price to go above the 50% level of the Fibonacci, alright? So now this area is the best are to be selling. So if you sold here, alright, you could have made a great profit, like this ould be 1-2 risk to reward. But of course, this is hindsight. But this is what I'm telling you, right? You ould always be selling at the premium zone. And you ould always be buying at a discounted zone. So I really hope that this video is clear and I really hope that you know what is premium and discounted zones. So we are slowly moving towards our ma"
+  },
+  {
+   "id": "passage-085",
+   "concept": "Describe Stop Loss With An Example",
+   "question": "Describe stop loss with an example of how price behaves around it.",
+   "text": "So this lot size here has to be directly predetermined before you enter the trade so you know exactly how much you're risking that goes based off of your stop loss and how much you're going to have on your stop loss. So let's say, for example, you're interested in entering this trade as a sell, right? Just for an example, or you know, what will do a buy? It's a lot easier to understand a buy. So we have a buy example on this market. Our stop loss is going to be, let's say 20 pips, our explainable pips are and how all this works in just a second. But let's just say it's 20 pips. And our goal right here is to figure out what our lot size is. Right. So we're going to, for now, for us to determi"
+  },
+  {
+   "id": "passage-086",
+   "concept": "How Does Trading Journal Work In",
+   "question": "How does trading journal work in a trade setup?",
+   "text": "• If the bid drops, exit your long position. • If the bid holds, Trade2Hold. • Expect a big move. • Foreshadows a huge buy order. • Why isn't the buyer dropping? • Above inflection point increases the win rate for this trade. Big Picture On the daily, SPY is in an uptrend channel. In the last week, we consolidated near the top end of the channel above 138, but broke below 138 and 137.50 the prior day. Today a gap up brings us above 138, and a good jobs number has us flirting with recent highs around 139. Holding above 139, looking for a move to 140–140.50. Intraday Fundamentals 2nd Day Earnings • Shares of Knight Capital, KCG, climbed 57 percent to $4.05 on Friday. For the week, however, the"
+  },
+  {
+   "id": "passage-087",
+   "concept": "Explain Liquidity And How A Trader",
+   "question": "Explain liquidity and how a trader uses it.",
+   "text": "A gambler with no money man- agement is guaranteed to bust out. C H A P T E R T W O WHAT MARKETS TO TRADE? M any people give little thought to life's important decisions. They stumble into them by accidents of geography, time, or chance. Where to live, where to work, what markets to trade—many of us decide on a whim, without much serious thought. No wonder so many are dissatisfied with their lives. You can choose your markets on a whim or pause to think whether to trade stocks, futures, or options. Each of those has pluses as well as minuses. Successful traders are rational people. Winners trade solely for the money, while losers get their kicks out of the excitement of the game. Where those"
+  },
+  {
+   "id": "passage-088",
+   "concept": "Describe Candlestick With An Example Of",
+   "question": "Describe candlestick with an example of how price behaves around it.",
+   "text": "If you notice this broke above this structure point right here, it breaking above this structure point made it bullish. So now this turns into the higher high, making this the higher high, then turns this into the higher low, because if you do our trusty snake trick, this is the point where the market has a turn. And if for whatever reason, you can't see it that clean, it's totally fine, because you can go back out to the line chart. And on the line chart, you can see that that's the higher high, that's the higher low. And then we want to make sure that we can squeeze price to the bodies of the candlesticks. And if you notice, guess what happens price comes all the way back down to this high"
+  },
+  {
+   "id": "passage-089",
+   "concept": "How Does Confirmation Work In A",
+   "question": "How does confirmation work in a trade setup?",
+   "text": "Unfortunately, this method only works 69% of the time, far short of the 80% I like to see. For example, look at Figure 18.6. The highest high in the Adam & Eve double top is at 28.72, on the Eve top, and the lowest low (the confirmation line) is at 25.78. Divide the difference (2.94) by 2 (1.47) and subtract the result from the lowest low to get a target of 24.31. Price reached the target at point A. Wait for breakout. As a trading signal, you will want to wait for the break- out before exiting a long position or opening a short one. The breakout price is the lowest low between the two tops, shown in Figure 18.6 as the confirma- tion line. If you sell your shares before confirmation, there i"
+  },
+  {
+   "id": "passage-090",
+   "concept": "What Is Risk To Reward In",
+   "question": "What is risk to reward in trading? Explain it clearly.",
+   "text": "That's really it. So that's pretty much every single feature when it comes to this MetaTrader 5. The last one and most creative one is I say you want to not close the whole entire position. I say you want to close partial. Now this would only work if we were to be in this position for more than 0.01 lots. For example, let's say we would be in this position 0.10 and you want to close half of your position. You can simply come into here and close 0.05 and then you click close and then you would be closing 50% of your position. So this is every single feature that it comes to actually executing a trade with straight market execution. Let's say you want to enter a trade and then you actually hav"
+  },
+  {
+   "id": "passage-091",
+   "concept": "Describe Stop Loss With An Example",
+   "question": "Describe stop loss with an example of how price behaves around it.",
+   "text": "So this right here is probably when you were looking at metadata five on your phone and you were probably a little bit confused whether you were ready to actually either place a market instant execution. You're probably curious on what's a buy limit, sell limit, buy, stop, sell, stop, and these other pending orders that are right here. So this is once you are ready to go ahead and execute the trade. So let's say you're looking at NZ, the JPY, for example, and you're ready to go ahead and execute that trade and you're ready to place either a buy or a sell. So you want to place a buyer or sell based off of where the market is exactly right now. You would just go ahead, go to market execution, "
+  },
+  {
+   "id": "passage-092",
+   "concept": "How Does Entry Work In A",
+   "question": "How does entry work in a trade setup?",
+   "text": "The second thing you should do re- garding building your system or technique is to bear the fundamental Now we will take the exact same trades, only, using the Black- equation of trading in mind It will guide you in the right direction Scholes stock option pricing model from Chapter 5, we will convert the regarding inefficiencies in your system or technique, and when it is entry prices to theoretical option prices. The inputs into the pricing used in conjunction with the principle of not restricting the degrees of model are the historical volatility determined on a 20-day basis (the freedom, you will have obtained a technique or system on which you calculation for historical volatility is al"
+  },
+  {
+   "id": "passage-093",
+   "concept": "What Should A Trader Know About",
+   "question": "What should a trader know about position sizing before taking a trade?",
+   "text": "For instance, perhaps you are buying into a decline and then some news hits the market that causes ranges to expand. In this case, assuming you have on part of the intended position size, it may make sense to not complete your buying program, but to move the stop further away from the market. The total risk on the trade is equal to or less than the original intended risk, but the position size will be much smaller against a further stop. This is not actually an increase of risk in any way, as the total bottom line for the trade will be the risk that was initially allocated. Managing Gaps Beyond Stops Though many markets are moving toward round-the-clock trading, there are still cases where a"
+  },
+  {
+   "id": "passage-094",
+   "concept": "What Is Entry In Trading Explain",
+   "question": "What is entry in trading? Explain it clearly.",
+   "text": "Once again, note that this is not the same thing as an entry that requires scaling in to reach full size as the market moves against the entry price. Add Back Only After Partial Exits As another example, consider a trader who gets into a trade, takes half of it off at a 1X profit (where X is the initial dollar amount risked on the trade) and then finds the trade back at the entry price. This trader can add the half she already exited back to the trade; a stop-out at the initial stop point will now be only a half-sized loss because of the offsetting win on half the initial position. A trader establishing a position in an accumulation area could go through a process of selling part of her expo"
+  },
+  {
+   "id": "passage-095",
+   "concept": "Describe Entry With An Example Of",
+   "question": "Describe entry with an example of how price behaves around it.",
+   "text": "This is a single example, but the same concept can be applied to any set of properly related time frames: 1-minute/5-minute, 10-minute/30-minute, daily/weekly, or weekly/monthly. Figure 6.9 A Breakout on the Intraday (Left Pane) Serves as an Entry into the Higher Time Frame Pattern Some traders simplify this approach to merely trading breakouts of the previous bar on the trading time frame. Over a large set of trades, this approach is hit or miss because the high of the trading time frame bar may or may not actually be an important point in the market or on the lower time frame. There is no magic to a breakout of the bar on any time frame, because the chart is simply a representation of the "
+  },
+  {
+   "id": "passage-096",
+   "concept": "Explain Position Sizing And How A",
+   "question": "Explain position sizing and how a trader uses it.",
+   "text": "For example, assume a Bonds and Soybeans as 0, but you feel it should be lower, say -.25. You market system with an optimal f of .8 and a biggest loss of $4,000. really should not adjust correlation coefficients lower, as lower correla- Therefore, f$ is $5,000. Let's suppose the optimal weighting for this tion coefficients tend to have you increase position size. In short, if component of the portfolio is 1.25. Therefore you will trade one unit of you're going to err in the correlation coefficients, err by moving them this component for every $4,000 ($5,000/1.25) in account equity. As upward rather than downward. Moving them upward will tend to move you can see, as soon as the component sees"
+  },
+  {
+   "id": "passage-097",
+   "concept": "What Is Fair Value Gap In",
+   "question": "What is fair value gap in trading? Explain it clearly.",
+   "text": "There is no mystical, magical process at work here or at any other time in the market. Buying and selling pressure moves prices—only this, and nothing more. If someone really wants to buy and to buy quickly, the market will respond to the buying and sellers will raise their offers as they realize they can get a better (higher) price. Similarly, when large sell orders hit the market, buyers who were waiting on the bid will get out of the way because they realize that extra supply has come into the market. More urgency to sell means lower prices. More buying pressure means higher prices. The conclusion is logical and unavoidable: buying and selling pressure must, by necessity, leave patterns i"
+  },
+  {
+   "id": "passage-098",
+   "concept": "What Should A Trader Know About",
+   "question": "What should a trader know about candlestick before taking a trade?",
+   "text": "But right now, we cannot confirm this higher high and where it is until this candlestick does not close in the next hour and 20 minutes. This next hour and 20 minutes is going to be used to identify where this higher high officially closes. So right now, we're kind of just moving this up and down into the market finishes closing it. Once that market finish closing it, we can identify to that point and the market can either do two things. Start to have a retracement or continue pushing to the upside. If it continues pushing to the upside, all we have to do is just keep moving that higher high with it. Very similar to how it did with this candlestick because once upon a time, this was the high"
+  },
+  {
+   "id": "passage-099",
+   "concept": "Explain Equilibrium And How A Trader",
+   "question": "Explain equilibrium and how a trader uses it.",
+   "text": "If a big buyer comes in and pushes the market 4 percent, that's an advantage. He still has to get out of that position. Unless he's right about the market, it doesn't seem like large size would be an advantage. He doesn't have to get out of the position all at once. Foreign exchange is a very psychological market. You're assuming that the market is going to move back to equilibrium very quickly-more quickly than he can cover his position. That's not necessarily the case. If you move the market 4 percent, for example, you're probably going to change the market psychology for the next few days. ==== So youre saying size is an advantage? ==== It's a huge advantage in foreign exchange. ==== How "
+  },
+  {
+   "id": "passage-100",
+   "concept": "How Does Equilibrium Work In A",
+   "question": "How does equilibrium work in a trade setup?",
+   "text": "Journal of Financial Economics 10 161–185 Swift, J 1726 Travels into Several Remote Nations of the World . . . by Lemuel Gulliver. B. Motte Swishchuk, A 2004 Modeling of variance and volatility swaps for ﬁnancial markets with stochastic volatility. Wilmott magazine 64–77 (September) Taylor, SJ & Xu, X 1994 The magnitude of implied volatility smiles: theory and empirical evidence for exchange rates. The Review of Futures Markets 13 355–380 Thompson, G 2000 Fast narrow bounds on the value of asian options. Technical Report, University of Cambridge Thomson, R 1998 Apocalypse Roulette: The lethal world of derivatives. Pan Thorp, EO & Kassouf, S 1967 Beat the Market. Random House Thorp, E 2002 Wh"
+  },
+  {
+   "id": "passage-101",
+   "concept": "Explain Position Sizing And How A",
+   "question": "Explain position sizing and how a trader uses it.",
+   "text": "If it is clear that prices are moving because these billions are kicking into the market, it is a lot less interesting than if a breakout occurs because the Russians are buying. Let's say you do buy a market on an upside breakout from a consolidation phase, and the price starts to move against you—that is, back into the range. How do you know when to get out? How do you tell the difference between a small pullback and a bad trade? Whenever I enter a position, I have a predetermined stop. That is the only way I can sleep. I know where I'm getting out before I get in. The position size on a trade is determined by the stop, and the stop is determined on a technical basis. For example, if the ma"
+  },
+  {
+   "id": "passage-102",
+   "concept": "Analyse This Setup A Signal Group",
+   "question": "Analyse this setup: A signal group posted a 'guaranteed 100% profit' trade with no chart, no entry, no stop loss and no reasoning. Should I take this trade?",
+   "text": "Verdict: NO TRADE. Reason: No chart, no levels, no reasoning. Never take a trade you cannot verify yourself. No trade. Rule: when there is no clear high-probability setup with at least 1:2 risk to reward and a clear invalidation level, the correct trade is no trade. Capital protection comes first."
+  },
+  {
+   "id": "passage-103",
+   "concept": "How Does Trading Journal Work In",
+   "question": "How does trading journal work in a trade setup?",
+   "text": "In summer 2001, Lucent (LU) was in the news with another earnings disappointment, having slid from 80 to 6. The journalists were aghast, but that stock has completed its bear market, traced an attractive bullish divergence, and was poised for a rally. A rise from 6 to 9 is a 50% increase. Stocks that people tout at parties are often good candidates for shorting. By the time outsiders become interested, the rise tends to be over. The idea is to maintain your curiosity and use tips not on their face value but only as invitations to look at this or that stock. I find that my yield, the percentage of tips that I end up trading in either direction, is about 5%—I end up trading one out of 20. I ha"
+  },
+  {
+   "id": "passage-104",
+   "concept": "How Does Trading Journal Work In",
+   "question": "How does trading journal work in a trade setup?",
+   "text": "This was no \"I read the Wall Street Journal daily and watch CNBC\" pat deja vuish interview. In One Good Trade, we had introduced the Franchise, SMB's equivalent of the number-one pick in the NFL. The Franchise has since moved on to his own firm, but all good organizations must find ways to replace elite performers. That seat is now occupied by TO, literally. There is so much you can learn from his journey to consistently profitable. TO is the ultimate competitor. If anyone reads this chapter and can honestly say you compete like TO, I would like to meet you. First, I do not believe you. But second, please look me up, give me a ring, and I will probably hire you for our prop desk. And there i"
+  },
+  {
+   "id": "passage-105",
+   "concept": "Explain Fair Value Gap And How",
+   "question": "Explain fair value gap and how a trader uses it.",
+   "text": "CHAPTER 10 Trade Examples The main part of intellectual education is not the acquisition of facts but learning how to make facts live. —Oliver Wendell Holmes This chapter presents several examples of the trading patterns and ideas in this book applied to real-world market scenarios. Keep in mind that these examples reflect my trading style, which is a pure swing trader's approach that can be summarized as follows: Understanding bigger picture money flows between markets. In stocks this might mean understanding the difference in performance between domestic and foreign indexes, and then understanding which sectors offer the most attractive opportunities. This concept can be adapted to other a"
+  },
+  {
+   "id": "passage-106",
+   "concept": "How Does Trading Journal Work In",
+   "question": "How does trading journal work in a trade setup?",
+   "text": "Go to the gym or do something physical. Have a non-trading-related conversation with another person. Trading is an isolating experience, even if you are surrounded by other traders. Sometimes we get so stuck inside our heads that a normal two-minute conversation can do wonders. Talk to the clerk at Starbucks. Call your mom. Do whatever it takes to break the cycle. Write something with pencil and paper. At least for me, there is some kind of magic in pencil and paper; it is not the same to type on a keyboard. As for what to write, it might be a good idea to write in your trading journal, but even a grocery list will work. Just write. Breathe deeply. If you can slow your body down and get cont"
+  },
+  {
+   "id": "passage-107",
+   "concept": "What Should A Trader Know About",
+   "question": "What should a trader know about trading journal before taking a trade?",
+   "text": "For instance, a discourse on how to build a jet engine professional journals to fill in many of the gaps in putting this book can be very detailed without having to teach you chemistry so that you together. know how jet fuel works. Likewise with this book, which relies quite This book does not require that you utilize a mechanical, objective heavily on many areas, particularly statistics, and touches on calculus. I trading system in order to employ the tools to be described herein. In am not trying to teach mathematics here, aside from that necessary to other words, someone who uses Elliott Wave for making trading deci- understand the text. However, I have tried to write this book so that if"
+  },
+  {
+   "id": "passage-108",
+   "concept": "Explain Candlestick And How A Trader",
+   "question": "Explain candlestick and how a trader uses it.",
+   "text": "And if you notice, there you are going to be left with the actual no gap candlesticks candles on the ice server. So basically, somebody created an indicator that fills in the gap for those candlesticks that have gaps, right? This is just a very simple indicator. And this is not really an indicator. This is more of just an actual tool that's going to help you have the markets be as clean as mine. So once again, if I were to take a couple of steps back, this is without the no gap candlesticks indicator. As you can see, there's gaps right here. I then turn on the gap candlestick indicator and then it has a fill, but it still looks a little off. So all you have to do is just double click those c"
+  },
+  {
+   "id": "passage-109",
+   "concept": "What Should A Trader Know About",
+   "question": "What should a trader know about candlestick before taking a trade?",
+   "text": "Now you guys can see if we were to go to the line chart, for example, you can see how this created lower high, lower low, lower high, lower low. And then we shifted bullish. So right now that this market has shifted bullish, we can simply wait for a retracement to them by, but we don't know if this move has stopped. We don't know if this is the ultimate higher high or not. So let's see what this market brings. So right now it's showing some type of a retracement. So this is the confirmed higher high. And now right here we're having a retracement. And this can be the perfect higher low to then create a new higher high. So this market is yet to break above this higher high. And into that candl"
+  },
+  {
+   "id": "passage-110",
+   "concept": "Explain Drawdown And How A Trader",
+   "question": "Explain drawdown and how a trader uses it.",
+   "text": "==== Drawdown ==== The equity reduction in an account. The maximum drawdown is the largest difference between a relative equity peak and any subsequent equity low. Low drawdowns are a desirable performance feature for a trader or a trading system. ==== Earnings per share (EPS) ==== A company's total after-tax profits divided by the number of common shares outstanding. ==== Elliott Wave analysis ==== A method of market analysis based on the theories of Ralph Nelson Elliott. Although relatively complex, the basic theory is based on the concept that markets move in waves, forming a general pattern of five waves (or market legs) in the direction of the main trend, followed by three corrective wa"
+  },
+  {
+   "id": "passage-111",
+   "concept": "What Should A Trader Know About",
+   "question": "What should a trader know about trading journal before taking a trade?",
+   "text": "\"The Big Picture—Macro Perspective on the Capital Markets, Economy, Technology, and Digital Media.\" How Hard Is It to Become the Michael Jordan of Trading? The Big Picture, 14 July 2011. Web. 03 Jan. 2013. Rogers, Jim. A Gift to My Children: A Father's Lessons for Life and Investing . New York: Random House, 2009. Print. Rosenbloom, Corey. The Complete Trading Course: Price Patterns, Strategies, Setups, and Execution Tactics . Hoboken, NJ: John Wiley & Sons, 2011. Print. \"Rounders.\" IMDb . IMDb.com, n.d. Web. 03 Jan. 2013. Ruiz, Rebecca. \"Are Too Many Americans Earning Four-Year Degrees?\" The Choice Are Too Many Americans Earning Four Year Degrees Comments . New York Times, 19 Oct. 2011. Web"
+  },
+  {
+   "id": "passage-112",
+   "concept": "Describe Risk Of Ruin With An",
+   "question": "Describe risk of ruin with an example of how price behaves around it.",
+   "text": "The answer is edly and holding the position till expiration, losing on some and winning a distribution of outcomes where the left tail (the adverse outcomes) is on others but netting out a profit in the end. Thus, the option is said to unbounded and goes to minus infinity. Long option positions allow us to be fairly priced. bound the adverse tail of the distribution of outcomes. We will not cover the specific mathematics of the Binomial Model. You may take issue with this axiom. It seems irreconcilable that the Rather, we till cover the mathematics of the Black-Scholes Stock Option risk of ruin be less than 1 (i.e., ruin is not certain), yet I contend that in Model and the Black Futures Opti"
+  },
+  {
+   "id": "passage-113",
+   "concept": "What Is Candlestick In Trading Explain",
+   "question": "What is candlestick in trading? Explain it clearly.",
+   "text": "Once again, I would not count that as the structure point. I feel like the snake would pass right by there. Exactly how it did here. And if we would have looked at it on the candlestick chart, I don't see any elbows being created. So right now we have lower high, we have a lower low. And this trade as of right now has not body candlestick closed below. No body candlestick closure, no confirmation. And now that we have a body candlestick closure below, we can then confirm that this is actually indeed a proper lower low structure point. So I would go ahead and then count this as the lower low. You don't know where to place the lower high. Go to the line chart and find the cleanest structure po"
+  },
+  {
+   "id": "passage-114",
+   "concept": "Explain Risk To Reward And How",
+   "question": "Explain risk to reward and how a trader uses it.",
+   "text": "You know it sucks if you only get to drive one supercar now. Lamborghini Twin Turbo just sold it. Wide body ears is at the shop. The rear brake caliper is broken. They're fixing it. The Porsche, I blew the second gear on the Porsche drifting. Rolls Royce is finally getting them wrapped. Should be done today or tomorrow. What other car do I have? Maybe I'm not going to drive. Oh yeah, I saw the scout pack. I got rid of the scout pack. The scout pack is gone. That was probably the dumbest thing I've got. Yeah, side by side. The side by side is in the shop as well. Well, half of my feet right now is in the shop. I only get to drive a Ferrari right now. We were up $430 I think and we hit the goa"
+  },
+  {
+   "id": "passage-115",
+   "concept": "What Is Confirmation In Trading Explain",
+   "question": "What is confirmation in trading? Explain it clearly.",
+   "text": "The rise between the two bottoms should be at least 10%, as measured from the lowest bottom low to the rise high. Bottom low prices. The bottom to bottom price variation should be small. The basic rule is that two bottoms should appear to be near one another on the price scale. Figure 16.2 shows a price variation of about 1%. 4366_16.qxd 2/23/05 11:39 AM Page 262 262 Double Bottoms, Eve & Eve Table 16.1 Identification Characteristics Characteristic Discussion Downward price trend Prices trend downward to the pattern and should not drift below the left bottom. Bottom shape Eve bottoms are wide, rounded turns, not narrow price spikes, and not V shaped. Rise between bottoms At least 10% from th"
+  },
+  {
+   "id": "passage-116",
+   "concept": "What Should A Trader Know About",
+   "question": "What should a trader know about risk management before taking a trade?",
+   "text": "Markets are about as soft as a gladiator fight. Life on the battle- field is measured in money. Everybody's fighting to take it away from you—competitors, vendors, and brokers. Losing money is easy; making it is hard. Money management has two goals: survival and prosperity. The first priority is to survive, then to grind out steady gains, and finally, to make spectacular gains. Beginners tend to have those priorities reversed. They shoot for spectacular gains but never think about long-term survival. Putting survival first makes you focus on money management. Serious traders are always focused on minimizing losses and growing equity. The most successful money manager I know keeps saying he's"
+  },
+  {
+   "id": "passage-117",
+   "concept": "What Should A Trader Know About",
+   "question": "What should a trader know about liquidity before taking a trade?",
+   "text": "subsidiary to mask liquidity shortfalls at the company that resulted from wrong-way bets on European debts. Customer accounts were frozen, and MF Global filed the eighth-largest U.S. bankruptcy. As I'm writing this, cleints have received about 75 percent of their funds back, and are still waiting to see what happened to the rest. (Canadian clients, because of stricter Canadian banking laws, received all of their funds back in 10 days.) This incident has put a blemish, to put it lightly, on the futures industry. Hedge funds have gone out of business, careers and businesses have been destroyed. Individual traders continue to wait for the remaining 25 percent of their funds. I didn't have any a"
+  },
+  {
+   "id": "passage-118",
+   "concept": "How Does Confirmation Work In A",
+   "question": "How does confirmation work in a trade setup?",
+   "text": "Volume is usually higher on the left peak than on the right. Linear regression on the volume from peak to peak says it trends lower. Confirmation price. Wait for price to close below the confirmation line before trading a stock showing a double top. The reason for this delay is that 65% of the time, price will not drop to the confirmation line before making a new high. Only after price confirms the pattern does a twin-peak pattern become a true double top. Focus on Failures Double tops have two types of failures. The first is one of identification. You must wait for price to close below the confirmation line. Only then does the twin-peak pattern become a true double top. You can try trading "
+  },
+  {
+   "id": "passage-119",
+   "concept": "What Is Fair Value Gap In",
+   "question": "What is fair value gap in trading? Explain it clearly.",
+   "text": "That data varies in the same pattern as volume; how- ever, open interest is much more stable than volume. Similar to volume, open interest in- creases as market activity increases; therefore, it reflects the same fundamentals. Total open interest can be a preferable substitute for volume in many of the indi- cators covered in the previous sections. It should be remembered that open interest, as well as volume, is usually available on downloaded data one day late. These numbers could be manually downloaded from Bloomberg, but it is safer to use them as a longer- term indicator, which best suits their purpose. A spreadsheet example of applying OBV to S&P futures, using both total volume and to"
+  },
+  {
+   "id": "passage-120",
+   "concept": "Explain Backtesting And How A Trader",
+   "question": "Explain backtesting and how a trader uses it.",
+   "text": "In daily data, opens are usually set by an auction process and may not be the first trade of the day. Also, most markets have electronic sessions that precede their official opens, so the instrument may have traded for many hours before the opening print. opening range A term used to describe the range price trades within a specific time following the open. Traders may use opening ranges from a few minutes to an hour. opening skew The tendency of the opening print to cluster near the high or low of the session, rather than to be somewhere in the middle. This is commonly assumed by traders to be evidence of a market inefficiency when in fact, it is completely explainable by the properties of "
+  },
+  {
+   "id": "passage-121",
+   "concept": "How Does Equilibrium Work In A",
+   "question": "How does equilibrium work in a trade setup?",
+   "text": "For example, a market trading at 81 (or 92) would move to 64 (82) or 100 (102); either would be one unit up or down based on the square root. The rule also states that a price may move to a level that is a multiple of its square root. A similar concept can be found greatly expanded in the works of Gann (Chapter 14). NOFRI'S CONGESTION-PHASE SYSTEM Markets spend the greater part of their time in nontrending motion, moving up and down within a range determined by near-stable equilibrium of supply and demand. Most trend followers complain about the poor performance that results from markets that fail to move continuously in one direction. However, their systems are designed to conserve capital "
+  },
+  {
+   "id": "passage-122",
+   "concept": "Analyse This Eurusd Setup Liquidity Sweep",
+   "question": "Analyse this EURUSD setup: liquidity sweep above equal highs, bearish displacement down. Price is now at 1.092. Give a full trade plan: direction, entry, exit, stop loss, risk and confidence.",
+   "text": "Direction: SHORT (DOWN). Entry (IN): 1.092. Stop loss (SL): 1.095 (0.0029999999999998916 points against entry). Take profit (OUT): 1.086 (0.006000000000000005 points in favour). Risk:Reward = 1:2.0 (TP distance 0.006000000000000005 / SL distance 0.0029999999999998916). Risk: 1.0% of the $10,000 account = $100.00. Position size: 0.33 lots (risk $100.00 / SL distance 0.0029999999999998916). Confidence: 82%. Reasons: liquidity sweep above equal highs, bearish displacement down; entry is at a discount/structural level, not chasing price; the stop sits beyond the structure that would invalidate the idea; the target is at least twice the risk, so one win covers two losses."
+  },
+  {
+   "id": "passage-123",
+   "concept": "What Is Drawdown In Trading Explain",
+   "question": "What is drawdown in trading? Explain it clearly.",
+   "text": "As should by now be obvious, when the biggest loss was Furthermore, the greater the equity in the account, the more trading encountered (again we're speaking historically what would have hap- on an integer contract basis will be the same as trading on a fractional pened), you would have lost $5,500 for each contract you had on, and contract basis. The limit here is an account with an infinite amount of would have had 1 contract on for every $10,000 in the account. At that capital where the integer bet and fractional bet are for the same amounts point, your drawdown is 55% of equity. Moreover, the drawdown might exactly. continue: The next trade or series of trades might draw your account Thi"
+  },
+  {
+   "id": "passage-124",
+   "concept": "What Is Trend In Trading Explain",
+   "question": "What is trend in trading? Explain it clearly.",
+   "text": "It is relevant that NKE is an institutional name, a \"real stock,\" and therefore has more bounce capacity than a stock that institutions don't own. • The first half of 2012, NKE spent trending up and then forming a top, failing to break out, and starting to roll over. The selling that precedes the exhaustion gap indicates that most of the longs have already gotten out of positions and the shorts are less likely to pile in right after such a large decline. • In these situations, panic selling after the gap is a possible scenario, particularly in this case as NKE gets below longer-term support, but then if a buyer can be identified, good opportunities for countertrend longs can develop. SPY: Bi"
+  },
+  {
+   "id": "passage-125",
+   "concept": "Explain Market Structure And How A",
+   "question": "Explain market structure and how a trader uses it.",
+   "text": "Yes, would you have much been better off entering at the retest. Yes But these break and retest examples are literally everywhere in the market I can just simply go to the left and I can almost guarantee you I can find another one of these and just a simple Like in any possible scenario in any possible time frame you can find these examples right here perfect example could be this This right here is technically a resistance level resistance level has three touches If we look at this on the actual market structure time frame, you can see how this market structure has more than One two and then three we confirm it with the actual body candlesticks And yes, you notice here this never body candl"
+  },
+  {
+   "id": "passage-126",
+   "concept": "How Does Liquidity Work In A",
+   "question": "How does liquidity work in a trade setup?",
+   "text": "Was your confidence shaken at all that year? Did you go back to the drawing board? I went back and designed a lot of risk management systems. I paid strict attention to the correlations of all my positions. From that point on, I measured my total risk in the market every day. When you trade currencies, do you use the interbank market or the futures market? I only use the interbank market, unless I am doing an arbitrage trade against the /MM. [The International Monetary Market (IMM) is a subsidiary of the Chicago Mercantile Exchange and the world's foremost currency futures exchange.] The liquidity is enormously better, the transaction costs are much lower, and it is a twenty-four-hour market"
+  },
+  {
+   "id": "passage-127",
+   "concept": "Describe Confirmation With An Example Of",
+   "question": "Describe confirmation with an example of how price behaves around it.",
+   "text": "Only then should a trader take a position in the stock or sell an existing holding. CNF Inc. (Trucking/Transportation Leasing, NYSE, CNF) 35 Adam 34 Eve 33 32 31 Breakaway 30 Exhaustion 29 Confirmation Line 28 27 Continuation Breakaway 26 25 24 Exhaustion 23 22 21 20 19 01 Apr May Jun Jul Aug Sep Oct Nov Dec Jan 02 Feb Figure 19.1 This is a good example of an Eve & Adam double top, except for the volume trend. Volume is usually heavier on the right top than the left. Gaps set off an island chart pattern in September and December. 4366_19.qxd 2/23/05 11:42 AM Page 309 Identification Guidelines 309 This figure also shows good examples of gaps: breakaway, continuation, and exhaustion. The first"
+  },
+  {
+   "id": "passage-128",
+   "concept": "How Does Trend Work In A",
+   "question": "How does trend work in a trade setup?",
+   "text": "Like you need to properly know how to read price action. Now, I'm not saying you need to properly have a strategy for you to have accuracy with the news. No, that's not what I'm saying. I'm saying if you know how to read price action, you can be a scalper, a day trader, swing trader, you can be whatever type of trader. But as long as you know how to read price action correctly, you can determine if something is bullish or bearish, the news 70% of the time will follow the trend of where the price action dictates. That is a simple fact, right? Now, I'm not saying if you have my strategy or view trade with my strategy, that the fundamentals will follow that strategy. No, no, no, I'm not saying "
+  },
+  {
+   "id": "passage-129",
+   "concept": "Explain Risk Management And How A",
+   "question": "Explain risk management and how a trader uses it.",
+   "text": "Once we amend modern portfolio theory to separate the notions of weight and quantity, we can return to the stock trading arena with this now reworked tool. We will see how almost any nonleveraged portfolio of stocks can be improved dramatically by making it a leveraged portfo- lio, and marrying the portfolio with the risk-free asset. This will become intuitively obvious to you. The degree of risk (or conservativeness) is then dictated by the trader as a function of how much or how little lev- erage the trader wishes to apply to this portfolio. This implies that where a trader is on the spectrum of risk aversion is a function of the leverage used and not a function of the type of trading vehi"
+  },
+  {
+   "id": "passage-130",
+   "concept": "Explain Stop Loss And How A",
+   "question": "Explain stop loss and how a trader uses it.",
+   "text": "And I want to educate you guys on different ways of actual trading first before you actually know how to manage a trade because you first need to learn how to trade before you can learn how to manage it. And while Mia was just talking and explaining that, you can just see how we went from being negative 20 cents to pretty much now being break even or positive two to three cents. Now, if I were to want to close this position, all I would have to do once again is just click on that close click on the tab of the actual trade, I could go ahead and click close. And at this point, I would just click close that orange bar that has just popped up there. And it would say you would close with 13 cents"
+  },
+  {
+   "id": "passage-131",
+   "concept": "Describe Drawdown With An Example Of",
+   "question": "Describe drawdown with an example of how price behaves around it.",
+   "text": "You may want to expand your horizons, and add another tool to your trading tool chest. The second reason for becoming an expert with a new trading system is based on risk management. By diversifying your trading strategy, you may reduce the likelihood of an extended drawdown. All trading systems have drawdown, but if you have a complementary trading system, one that is likely to make profits while the other is struggling, then you have the makings of a solid trading strategy. Many professional traders eventually get to the stage where trading diversified trading strategies makes sense. It is not necessary, of course, but it is possible for you to become an expert all over again with a new tr"
+  },
+  {
+   "id": "passage-132",
+   "concept": "Explain Candlestick And How A Trader",
+   "question": "Explain candlestick and how a trader uses it.",
+   "text": "I don't even know what this is to be honest. Maybe this is just a settings area that you can do something about saving your charts. I always have it set up like this. I've actually never even changed this right here. I have no idea what this is. The button next to that is the quick search. I have no idea what this is either. I have never used it. This right here is just the settings on trading view as a whole. So the settings is once again about the candlesticks. Obviously, I don't have my candlesticks checked because I have the no gap candlestick setting option on the trading view. This is what I have for the status scales. Oh, this is the volume button right here. So as you can tell, OK, n"
+  },
+  {
+   "id": "passage-133",
+   "concept": "Describe Risk To Reward With An",
+   "question": "Describe risk to reward with an example of how price behaves around it.",
+   "text": "The four basic parity graphs highlight one of the most important characteristics of option trading. Buyers of options have limited risk (they can never lose more than the price of the option) and unlimited profit potential. Sellers of options have limited profit potential (they can never make more than the price of the option) and unlimited risk. 1 Given the apparently unbalanced risk-reward tradeoff, new option traders tend to have the same reaction: why would anyone do anything other than buy options? The purchase of an option results in a position with limited risk and unlimited profit, which certainly seems more desirable than the limited profit and unlimited risk that result from the sa"
+  },
+  {
+   "id": "passage-134",
+   "concept": "How Does Market Structure Work In",
+   "question": "How does market structure work in a trade setup?",
+   "text": "So I can explain something I'm not simply educated on. And if up to this point right now in my trading journey, I have literally not use it one single time. I feel like it's not necessary. I saw maybe 15 videos of this when I got started in my trading journey, none of them ever made sense. And I just simply wasted time and clouded my mind with information that I was simply never going to use and was not going to be effective in my trading style at all. So then I wasted time and not giving focus on to what actually mattered, which was the candlestick chart. That's what I'm going to do for you guys in this video. Tell you guys a little bit of what everything is literally only focus on what mat"
+  },
+  {
+   "id": "passage-135",
+   "concept": "How Does Stop Loss Work In",
+   "question": "How does stop loss work in a trade setup?",
+   "text": "Do you know the answer? The answer is greed. Since he needed money for a stereo, once prices cleared the top of the diamond, he should have put a limit order to sell at his target price. Although this technique limits the profit potential (because you get taken out even though the stock may double after that), it allows a trader to capture the turn near a high point. I have seen this behavior with event pat- terns. Prices shoot up, hit the target and then just as quickly decline. If you do not sell, you lose your profit. An example from my own trading: A few days ago, a stop-loss order sold my position in Rohm & Haas for a $113 profit in an earnings flag trade. If I used my profit target, I "
+  },
+  {
+   "id": "passage-136",
+   "concept": "How Does Stop Loss Work In",
+   "question": "How does stop loss work in a trade setup?",
+   "text": "The results are the target prices for upward and downward breakouts. Go long at the low Once a broadening top appears, buy after the stock makes its turn at the low. Long stop Place a stop-loss order 0.15 below the minor low. Should the stock reverse course, you will be protected. Go short at the high Sell short after prices start heading down at the top. Short stop Place a stop 0.15 above the minor high to protect against an adverse breakout. Cover the short when it turns at the bottom trend line and starts moving up. For a downward breakout, cover as it nears the target price or any support level. Partial decline Go long if a broadening top shows a partial decline. Consider adding to your "
+  },
+  {
+   "id": "passage-137",
+   "concept": "How Does Backtesting Work In A",
+   "question": "How does backtesting work in a trade setup?",
+   "text": "The farther you step back from a chart, the clearer the trend. If you display a daily chart, there will be some obvious trending periods and some equally clear sideways moves. Change that to a weekly chart, and the trends will seem much clearer. Change that to an hourly chart, and you'll see mostly noise. Lower frequency data translate into better performance when using longer-term trends. While there are always fast trends that show profits in backtesting, they tend to be less stable and inconsistent in their returns. Trends using longer calculation periods are more likely to track economic policy, such as the progressive lowering of interest rates by the central bank or a plan to allow the"
+  },
+  {
+   "id": "passage-138",
+   "concept": "Describe Liquidity With An Example Of",
+   "question": "Describe liquidity with an example of how price behaves around it.",
+   "text": "The foreign exchange market, also referred to as \"forex\" or \"FX,\" is the largest financial market in the world, with a daily average turnover of well over $1 trillion—30 times larger than the combined volume of all U.S. equity markets. \"Foreign exchange\" is literally the simultaneous buying of one currency and selling of another. Currencies are traded in pairs; for example, euro/U.S. dollar (EUR/USD) or U.S. dollar/Japanese yen (USD/JPY). The most liquid of these currencies are called the majors and make up more than 85 percent of all daily transactions in this market. The majors are made up of the following: Forex trading begins each day in Sydney and moves around the globe as the business "
+  },
+  {
+   "id": "passage-139",
+   "concept": "Describe Market Structure Shift With An",
+   "question": "Describe market structure shift with an example of how price behaves around it.",
+   "text": "Okay, so as you can see after the new lower low was made, we then wait for price to break the previous low, which would be this. Now this is considered to be a market structure shift for a bearish example. So I really hope that by now it ould be clear that what is market structure break and what is market structure shift. Okay, very simple. When market shifts, basically it means that the trend has shifted. And by market structure break, it means that the trend is going to continue. So keep these concepts in your mind. And I'll see you guys in the next video."
+  },
+  {
+   "id": "passage-140",
+   "concept": "Analyse This Ethusd Setup Range Low",
+   "question": "Analyse this ETHUSD setup: range low swept, bullish displacement, fair value gap entry. Price is now at 3400. Give a full trade plan: direction, entry, exit, stop loss, risk and confidence.",
+   "text": "Direction: LONG (UP). Entry (IN): 3400. Stop loss (SL): 3300 (100 points against entry). Take profit (OUT): 3600 (200 points in favour). Risk:Reward = 1:2.0 (TP distance 200 / SL distance 100). Risk: 1.0% of the $12,000 account = $120.00. Position size: 1.2 ETH (risk $120.00 / SL distance 100). Confidence: 82%. Reasons: range low swept, bullish displacement, fair value gap entry; entry is at a discount/structural level, not chasing price; the stop sits beyond the structure that would invalidate the idea; the target is at least twice the risk, so one win covers two losses."
+  },
+  {
+   "id": "passage-141",
+   "concept": "What Is Candlestick In Trading Explain",
+   "question": "What is candlestick in trading? Explain it clearly.",
+   "text": "So right now, I have my potential entry right under this level because when this candlestick closes under it, it is a engulfing candlestick. So just put my alarm under there to pretty much notify me once we have that engulfing candlestick. Even the 15 minute hasn't had the engulfing quite just yet. So we're going to stay up all night tonight because that literally might happen very, very, very soon. We actually ended up taking then the account from the 22 to about 60k in profit, more or less. Drum roll, please. $19,000 in profit. Now, how fast did this happen? Very fast. Let me show you guys. So right now, USDJPY, exactly how I explained yesterday. We literally explained the only way we ould"
+  },
+  {
+   "id": "passage-142",
+   "concept": "Explain Stop Loss And How A",
+   "question": "Explain stop loss and how a trader uses it.",
+   "text": "The calculation of this emergency stop loss is simple. 1. Subtract the resistance-level zone from the support-level zone. 2. Record the number of pips; this is the width of the consolidation box. 3. Divide the width of the consolidation box by 2. 4. Add this amount to the support-level zone. This price level is your emergency stop (as shown in Figure 5.15 ). The CAD/JPY four-hour last-kiss trade makes for a great example (see Figure 5.16 ). First, subtract support zone, 85.95, from the resistance zone, 88.23 (85.95-88.23 = 228 pips). Divide this amount by 2 (228 pips ÷ 2 = 114 pips). Figure 5.15 The emergency stop loss for the last-kiss trade is placed at the midpoint of the consolidation bo"
+  },
+  {
+   "id": "passage-143",
+   "concept": "What Should A Trader Know About",
+   "question": "What should a trader know about fair value gap before taking a trade?",
+   "text": "This can tell a trader to buy strength or sell weakness. The market is said to favor the direction indicated by the upper or lower part of the value area that has the high- est TPO count. When performing the TPO count, you must have a well-defined value area and limit the count to within that range. Using Figure 18.13 with the mode at 9523, count the TPOs prior to the interval that begins J. There were 16 TPOs above 9523 and 21 below (not including 8$ and 3Z). During time interval JJ, the balance shifted to the upside when it touched 9529, at which point there was a large increase in volume. This could be attributed to CTI 1 and CTI 2 exiting shorts and to a lesser degree, going long. The lo"
+  },
+  {
+   "id": "passage-144",
+   "concept": "Explain Entry And How A Trader",
+   "question": "Explain entry and how a trader uses it.",
+   "text": "If you are interested in learning about Fibonacci levels, please read The Trading Book written by my friend Anne-Marie Baiynd. Bella: You might say you are willing to make an investment in your trading with a first attempt loss. Okay, audience question. GMan, do you use Fibonacci for the retracements in the pullback? GMan: Great question. I do keep Fibonacci levels in mind, as well as the tape. When the stock starts to turn, I use that information, and I will combine these technical indicators to make a better entry, which helps when putting on a bigger size. For example, if we stop at support for a Fibonacci level and the stock turns, I may decide to enter with more size. Bella: Question fr"
+  },
+  {
+   "id": "passage-145",
+   "concept": "Explain Candlestick And How A Trader",
+   "question": "Explain candlestick and how a trader uses it.",
+   "text": "Can we make this a very tight area of interest like this? We have one. We have to include this one right here for it to be a valid one. One, two, and three, technically four, if we include this as well, so we can probably move it up just a little bit. And nothing else to the right. Now, let's see how that looks like on the daily with the candlesticks. Very clean on the daily, very clean elbow here, very clean elbow here and very clean elbow here. This one is not so clean on the candlestick chart, but we still indeed have three very valid elbows, including the candlesticks. So maybe on the line chart, you can have 10 structure points. But when you go verify this on the actual candlestick char"
+  },
+  {
+   "id": "passage-146",
+   "concept": "What Should A Trader Know About",
+   "question": "What should a trader know about liquidity before taking a trade?",
+   "text": "Now you wake up the next morning and discover that the exchange broke all trades more than, say, 30 percent down. What has happened? Your buy order was canceled as though it had never happened, but your sells stand, and you are now short the stock from 20 percent under the current price. If you are an individual trader, this kind of loss could put you out of business. This is not an isolated example; regulators and exchange officials make these random decisions several times a quarter in various stocks. There is no incentive for the individual trader to step into the breach and to provide liquidity in the event of severe declines, because your trades may simply be erased the next day. SUMMAR"
+  },
+  {
+   "id": "passage-147",
+   "concept": "What Should A Trader Know About",
+   "question": "What should a trader know about backtesting before taking a trade?",
+   "text": "There are other possibilities for scaling the x-axis, but these tend to be less used except in certain specific contexts. It is possible to aggregate bars not by ticks (transactions) but by trading volume. In this case, a bar would contain a certain number of shares or contracts, after which the next bar would begin. Another possibility is to have each bar end after a certain range is reached, so that, for instance, each bar would be 0.25 wide. (Be aware that the range bars created at the end of a trading day will be different from the ones created as the market unfolds. This makes backtesting and analysis on range bars virtually impossible.) Other types of charts include swing charts, point"
+  },
+  {
+   "id": "passage-148",
+   "concept": "Explain Fair Value Gap And How",
+   "question": "Explain fair value gap and how a trader uses it.",
+   "text": "Of course, these can mean dramatic and immediate changes in the P&L for any existing position, but many gaps in related markets (e.g., stocks in the same sector or industry) can show an imbalance that might have a lasting influence through the trading session. More and more markets are moving toward becoming true 24-hour markets; gaps in those markets are not actual gaps but are the result of overseas trading in our off-hours. Most futures markets are technically at this point already, and currencies certainly are. In another decade, this focus on overnight gaps is likely to seem like a quaint anachronism, but, for now, the open of our U.S. session is still important for many markets. It is "
+  },
+  {
+   "id": "passage-149",
+   "concept": "How Does Inducement Work In A",
+   "question": "How does inducement work in a trade setup?",
+   "text": "Returning to Jerry, he finds that he has a new problem. The government has indicated its desire to build the highway, but the necessary funds have not yet been authorized. With many other public works projects competing for a limited amount of money, it's possible that the entire highway project could be canceled. If this happens, Jerry intends to return to his original plan and move away. In order to make an informed decision, Jerry needs time to see what the government will do. If the highway is actually built, Jerry wants to purchase Farmer Smith's land. If the highway isn't built, Jerry wants to be able to walk away without any obligation. Jerry believes that he will know for certain wit"
+  },
+  {
+   "id": "passage-150",
+   "concept": "What Should A Trader Know About",
+   "question": "What should a trader know about market structure before taking a trade?",
+   "text": "And the goal for us to do here is just to try to minimize as much noise as possible and focus on as many things as this focus on like the clear market structure points. And right here, as you can tell, we can have here one structure point up here to go a little bit more to the left. And then we can also focus on one, two, three, four, five, six, seven, right? So we have more than three for sure. Let's look at it on the candlestick chart. So right here, as you can tell, we have one, two, three, four, five, six, seven, eight, nine. At that point right there, we got 10. So obviously, there is also a valid daily area of interest right in here. Now, if you can tell, what a coincidence that that d"
+  },
+  {
+   "id": "passage-151",
+   "concept": "What Is Liquidity In Trading Explain",
+   "question": "What is liquidity in trading? Explain it clearly.",
+   "text": "I have already taught you what liquidity is. Today I will teach you how to actually use it: how to take entries with it, exactly where to take the entry, and which entries carry a high probability. Make sure you maintain notes, because this is very important. The most important thing in trading is marking your levels. Start on the daily timeframe. Mark the levels on the daily timeframe so that you get your targets — from this place to that place, where is the market likely to go? Look at this scenario from the top. There is a clear trendline and price is selling off along it. All the sellers who were selling at this place — when price breaks above the trendline, what happens to them? They ar"
+  },
+  {
+   "id": "passage-152",
+   "concept": "What Is Order Block In Trading",
+   "question": "What is order block in trading? Explain it clearly.",
+   "text": "So just understand what is happening at a level: buyers are exiting, and sellers are pressing harder. Now find where the buyers actually are. If there is no buyer from here to there, where can a buy happen? At this area — the order block. The order block may be inside a single candle on the higher timeframe, but when you go down to a lower timeframe, this same area shows up as a proper zone. This is the area where buy limit orders will be sitting. Just imagine how many limit orders are resting there. If price comes back to this area, the market can move up from here. You do not need anything more complicated than this: capture the move from this level to that level. Mark the level on the hig"
+  },
+  {
+   "id": "passage-153",
+   "concept": "How Does Liquidity Work In A",
+   "question": "How does liquidity work in a trade setup?",
+   "text": "But the simple fact is: if there is no real buyer underneath, and I play this forward, the market drops down. Where to first? This liquidity here. Watch what happens inside this area again and again: on this timeframe, the buyers are very weak in this whole area and the sellers are very strong — this is clear. So when the trendline broke upward, fine, no problem; the market did not even come back to this level. But on the lower timeframe you can see there was no buyer at all — nobody — yet consolidation kept happening inside the market. And as soon as the trendline broke upward and the structure changed, you could take the entry above it and place your stop loss above very easily. Note this "
+  },
+  {
+   "id": "passage-154",
+   "concept": "Explain Stop Loss And How A",
+   "question": "Explain stop loss and how a trader uses it.",
+   "text": "Even if my stop loss is taken, my direction can never be wrong and my scenario logic never changes. The logic stays the same every time you use it; if price takes your stop loss and then goes up, you trade there too, with the same logic — but the scenario keeps changing each time. You can see it repeatedly: consolidation breaking upward, and people start feeling that the character of the market has changed and price is about to fall from here — wait, it already fell. Here too I saw the same thing: the market fell from here to this level and it will not leave this level, because there is still no good asset/entry there yet. And when price again moves upward from here, nobody will buy it; if a"
+  },
+  {
+   "id": "passage-155",
+   "concept": "Explain Moving Average And How A",
+   "question": "Explain moving average and how a trader uses it.",
+   "text": "If you are looking for a scalping strategy that tells you within five minutes where the entry is coming, keeps the stop loss small, and gives a much bigger target in exchange for that small stop loss, this is it. In this strategy we use only one tool: the moving average — specifically the 20 EMA. No other indicator is needed. First, what is a moving average? Take a simple average: if four people hold 100, 150 and 200 chocolates, on average they hold roughly 150 each. The same maths runs in the stock market. Each candle has its own price; a moving average takes the prices of the last candles and averages them, plotting one dot per candle, and joining the dots gives you the line — that line is"
+  },
+  {
+   "id": "passage-156",
+   "concept": "Explain Scalping And How A Trader",
+   "question": "Explain scalping and how a trader uses it.",
+   "text": "That is the whole setup for this 5-minute scalping strategy. Step 1: we need a green candle that closes above the 20 EMA coming from below — a candle that forms below the EMA and closes above it. Not every green candle above the EMA counts; it must cross from below and close above. If the candle was already above and just continues up, it does not qualify. If no such candle forms, there is no trade that day — that patience is part of the strategy. Step 2: after that green candle, wait for a red candle to form. The whole world uses a red candle for selling; in this strategy we use the red candle for buying. The red candle should not close back below the EMA — it should hold above it. Then, wh"
+  },
+  {
+   "id": "passage-157",
+   "concept": "What Is Moving Average In Trading",
+   "question": "What is moving average in trading? Explain it clearly.",
+   "text": "In the worked example the stop loss stayed small because the entry was close to the EMA. Target: measure with the risk-to-reward tool. We need at least 1:2, and this setup regularly offers 1:3 — in the example the move from the entry ran more than 1:3. Book at 1:2 if you want to be safe; 1:3 is the full target. Keep the rule fixed: risk is defined by the EMA, reward must be at least twice the risk, otherwise skip the trade. Selling is the exact reverse. Step 1: a red candle that closes below the 20 EMA coming from above. Step 2: wait for a green candle that does not close back above the EMA. Mark the low of that green candle; when a later candle breaks that low, enter short. Stop loss goes a"
+  },
+  {
+   "id": "passage-158",
+   "concept": "Describe Order Block With An Example",
+   "question": "Describe order block with an example of how price behaves around it.",
+   "text": "We have talked about order blocks many times before, but order block trading is such an important concept that if you learn to use it properly, it changes your trading. So what exactly is an order block? Understand it with an example. Suppose a big institution wants to buy a quantity of 100,000 of something. If it places the whole 100,000 quantity at one price in one go, it will not find that many sellers; and if it wants to sell, it will not find that many buyers. So the big institution splits its large order into small blocks — and those are what we call order blocks. When its first order executes, price often moves away, but the institution still wants to accumulate its full quantity — ta"
+  },
+  {
+   "id": "passage-159",
+   "concept": "What Is Order Block In Trading",
+   "question": "What is order block in trading? Explain it clearly.",
+   "text": "That is the whole idea of order block trading. Whenever an impulsive move comes in the market — price suddenly shoots up — that move cannot be made by a retail trader like you or me. A big institution has bought thousands of crores at that place; only then does price jump like that. So: where price has moved up suddenly, the institution's orders were there, and that is where the order block is. To mark it: find the impulsive move, then look at the candle just before it. The order block is the last opposite-colour candle before the impulsive move. For a bullish order block, price has risen sharply, so the candle before the rise is a red candle — draw your zone (with the rectangle tool) over t"
+  },
+  {
+   "id": "passage-160",
+   "concept": "Describe Order Block With An Example",
+   "question": "Describe order block with an example of how price behaves around it.",
+   "text": "The order block is the last green candle before the impulsive fall; mark that candle's range as the zone. The institution could not execute all its sell orders the first time, so it will bring price back to this level to sell as high as possible and then buy back cheaper. When price returns to the level, we place our sell order there too; when the institution sells, price falls sharply and we profit. A few practical rules. You will see many order blocks on a chart, and not every marked block will give you an entry — but when the entry comes, this concept works. Only mark blocks where the move after them is genuinely impulsive. If the moves are small and choppy, ignore them and do not trade t"
+  },
+  {
+   "id": "passage-161",
+   "concept": "What Should A Trader Know About",
+   "question": "What should a trader know about breaker block before taking a trade?",
+   "text": "In example after example, price returned to the marked block, moved in the expected direction, and the 1:2 target was achieved within a few candles. There is a related concept: the breaker block. Suppose you marked a bearish order block — price fell impulsively from a level, so you expect that when price returns to that level it will fall again. But this time it does not happen: price breaks through the level and goes up instead. The moment price breaks the order block and moves through it, that block becomes a breaker block, and its polarity flips. So a bullish order block that gets broken to the downside becomes a bearish breaker block: when price later comes back and taps that level from "
+  },
+  {
+   "id": "passage-162",
+   "concept": "What Is Order Block In Trading",
+   "question": "What is order block in trading? Explain it clearly.",
+   "text": "If a very long time passes before price comes back, the chances of the block working drop, because the institutions' interest may no longer be sitting there. Do not enter blindly the moment price touches the block. The refined method: mark the order block on a higher timeframe, then go down to a lower timeframe (for example the 5-minute chart) and wait for confirmation when price taps the level. For a short at a bearish block: wait until a candle confirms the rejection — for example a candle closing down through the level — and only then take the short entry. Your stop loss goes slightly beyond the order block (leave a small margin), and the target is again 1:2, which in the examples was ach"
+  },
+  {
+   "id": "passage-163",
+   "concept": "What Is Breaker Block In Trading",
+   "question": "What is breaker block in trading? Explain it clearly.",
+   "text": "To summarise the strategy: (1) find a strong impulsive move; (2) mark the last opposite-colour candle before it as the order block; (3) wait for price to return to that zone; (4) if the block is broken instead, treat it as a breaker block with flipped polarity; (5) take confirmation on a lower timeframe, stop loss just beyond the block, target a minimum of 1:2."
+  }
+ ]
+}

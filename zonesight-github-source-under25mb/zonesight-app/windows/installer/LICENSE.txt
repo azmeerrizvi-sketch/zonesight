@@ -1,0 +1,44 @@
+ZONESIGHT AI BY OMNIX GLOBAL — END USER LICENCE AGREEMENT
+
+Effective: 25 November 2026. Version 1.0.0.
+
+1. THE SOFTWARE
+ZoneSight AI is a desktop trading-analysis application by Omnix Global.
+It analyses chart screenshots and market data and returns a trading
+verdict (direction, entry, take profit, stop loss, risk, confidence,
+reasons) — or NO TRADE when no clear setup exists.
+
+2. NO FINANCIAL ADVICE, NO GUARANTEE
+ZoneSight AI provides analysis, not financial advice. Its calls can be
+wrong. Nothing in the software promises profit, any win rate, or any
+particular result. Past results do not predict future results. Trading
+involves substantial risk, including the possible loss of money. You are
+solely responsible for every trade you place.
+
+3. DEMO MODE IS THE DEFAULT
+The software ships in demo/paper mode. Live trading stays locked until
+you explicitly unlock it in Settings by typing the confirmation phrase.
+Unlocking live trading does not change the risks in section 2.
+
+4. YOUR KEYS AND PASSWORDS
+You enter your own Gemini API key in Settings; it is stored only in
+your operating system's secure storage on your device. The software
+never asks for, sees, transmits or stores any broker password — you sign
+in to your own broker inside the embedded browser yourself.
+
+5. LICENCE
+Omnix Global grants you a non-exclusive, non-transferable licence to
+install and use this software on your own Windows computer. You may not
+copy, resell, reverse-engineer or redistribute the software.
+
+6. LIABILITY
+To the maximum extent permitted by law, Omnix Global is not liable for
+any trading losses, lost profits, or any direct or indirect damages
+arising from the use of this software.
+
+7. PRIVACY
+See the Privacy Policy in the app (Settings → About → View Privacy
+Policy) and in PRIVACY-POLICY.md. The software sends no telemetry,
+analytics or advertising data.
+
+By clicking "I accept the agreement" you agree to these terms.
