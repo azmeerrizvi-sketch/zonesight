@@ -1,0 +1,46 @@
+name: Build ZoneSight Windows
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main ]
+
+jobs:
+  build-windows:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Flutter 3.24.5 (stable)
+        uses: subosito/flutter-action@v2
+        with:
+          flutter-version: '3.24.5'
+          channel: 'stable'
+          cache: true
+
+      - name: Enable Windows desktop
+        run: flutter config --enable-windows-desktop
+
+      - name: Get packages
+        run: flutter pub get
+
+      - name: Build Windows release
+        run: flutter build windows --release
+
+      - name: Stage the AI engine (llama.cpp b12844) beside the exe
+        shell: pwsh
+        run: |
+          $rel = "build/windows/x64/runner/Release"
+          $eng = Join-Path $rel "ai-engine"
+          New-Item -ItemType Directory -Force -Path (Join-Path $eng "models") | Out-Null
+          curl.exe -L -o llama.zip "https://github.com/ggerganov/llama.cpp/releases/download/b12844/llama-b12844-bin-win-cpu-x64.zip"
+          Expand-Archive -Path llama.zip -DestinationPath llama-bin -Force
+          Get-ChildItem -Path llama-bin -Recurse -Include *.exe, *.dll | Copy-Item -Destination $eng -Force
+          "Put the 3 model files in this folder - see MODELS-NOTE.md in the app folder." | Out-File -FilePath (Join-Path $eng "models/PUT-MODEL-FILES-HERE.txt") -Encoding utf8
+
+      - name: Upload the built app
+        uses: actions/upload-artifact@v4
+        with:
+          name: zonesight-windows-release
+          path: build/windows/x64/runner/Release
