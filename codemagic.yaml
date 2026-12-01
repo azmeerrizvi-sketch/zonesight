@@ -1,0 +1,40 @@
+# ZoneSight AI by Omnix Global — Windows build on Codemagic.
+#
+# The repository root IS the Flutter app (pubspec.yaml lives here).
+# Codemagic: Add application -> GitLab -> select this repo -> the
+# workflow below is picked up automatically from this file.
+#
+# Cost note (checked 2026-12-01): Codemagic's 500 free monthly
+# minutes are macOS-only. Windows builds are pay-as-you-go at
+# $0.045/min with no base fee — this workflow takes roughly
+# 10-20 minutes, i.e. under ~$1 per build.
+workflows:
+  zonesight-windows:
+    name: ZoneSight AI — Windows (.exe)
+    instance_type: windows_x2
+    max_build_duration: 60
+    environment:
+      flutter: 3.24.5
+    scripts:
+      - name: Enable Windows desktop and get dependencies
+        script: |
+          flutter config --enable-windows-desktop
+          flutter pub get
+      - name: Build Windows release
+        script: |
+          flutter build windows --release
+      - name: Add the AI engine (llama.cpp b12844, Windows CPU x64)
+        script: |
+          $rel = "build\windows\x64\runner\Release"
+          New-Item -ItemType Directory -Force -Path "$rel\ai-engine\models" | Out-Null
+          Invoke-WebRequest -Uri "https://github.com/ggml-org/llama.cpp/releases/download/b12844/llama-b12844-bin-win-cpu-x64.zip" -OutFile "$env:TEMP\llama-win.zip"
+          Expand-Archive "$env:TEMP\llama-win.zip" -DestinationPath "$env:TEMP\llama-win" -Force
+          $src = Get-ChildItem "$env:TEMP\llama-win" -Recurse -Filter "llama-server.exe" | Select-Object -First 1
+          Copy-Item (Join-Path $src.DirectoryName "*") -Destination "$rel\ai-engine" -Recurse -Force
+          Set-Content "$rel\ai-engine\models\PUT-MODEL-FILES-HERE.txt" "Copy the 3 model files from the ZoneSight Drive delivery folder into this folder: zonesight-lora.gguf (single file), qwen2.5-vl-3b-q4_k_m.gguf (join the 4 .part files), qwen2.5-vl-3b-mmproj-fp16.gguf (join the 3 .part files). Exact names and sizes are listed in the delivery note."
+      - name: Zip the runnable app folder
+        script: |
+          Compress-Archive -Path "build\windows\x64\runner\Release\*" -DestinationPath "ZoneSight-AI-Windows.zip" -Force
+    artifacts:
+      - ZoneSight-AI-Windows.zip
+      - build/windows/x64/runner/Release/**

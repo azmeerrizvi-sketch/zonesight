@@ -1,0 +1,23 @@
+# ZoneSight AI by Omnix Global — Windows build on AppVeyor.
+#
+# ALTERNATIVE cloud route (see ROUTE-1 notes): AppVeyor's free
+# open-source plan includes Windows build machines with Visual
+# Studio preinstalled, but ONLY for PUBLIC repositories. Use this
+# file only if the source repository is deliberately made public.
+# The repository root IS the Flutter app (pubspec.yaml lives here).
+version: 1.0.0.{build}
+image: Visual Studio 2022
+platform: x64
+install:
+  - ps: Invoke-WebRequest -Uri "https://storage.googleapis.com/flutter_infra_release/releases/stable/windows/flutter_windows_3.24.5-stable.zip" -OutFile "$env:TEMP\flutter_windows.zip"
+  - ps: Expand-Archive "$env:TEMP\flutter_windows.zip" -DestinationPath "C:\" -Force
+  - set PATH=C:\flutter\bin;%PATH%
+  - flutter config --enable-windows-desktop
+  - flutter doctor
+build_script:
+  - flutter pub get
+  - flutter build windows --release
+artifacts:
+  - path: build\windows\x64\runner\Release
+    name: ZoneSight-AI-Windows
+    type: zip

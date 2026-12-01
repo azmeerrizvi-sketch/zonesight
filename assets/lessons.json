@@ -1,0 +1,187 @@
+[
+  {
+    "module": "a",
+    "order": 1,
+    "title": "What You Are Actually Trading",
+    "body": "Every instrument in ZoneSight — a forex pair like EURUSD, gold (XAUUSD), a crypto pair like BTCUSDT, or an index like NAS100 — is traded as a price that moves up and down on a chart. Going LONG means you buy, expecting price to rise. Going SHORT means you sell, expecting price to fall. Your profit or loss comes from the distance price moves multiplied by your position size, minus costs such as the spread. Example: if BTC rises from 97,600 to 99,200, a long position gains from that 1,600-point move; the same move against a short position is a loss of the same distance. Nothing here requires owning the asset — you are trading the price movement itself. That is why the first skill is not predicting: it is reading what price is doing right now, and knowing exactly how much you lose if you are wrong."
+  },
+  {
+    "module": "a",
+    "order": 2,
+    "title": "Anatomy of a Candle",
+    "body": "A candlestick summarises one period of trading with four numbers: the open, the high, the low and the close (OHLC). The thick part, the body, runs from open to close. The thin lines, the wicks (or shadows), show how far price travelled beyond the body before coming back. A green candle closed above its open — buyers won that period. A red candle closed below its open — sellers won. The wicks tell the rejection story: a long lower wick means price fell but buyers pushed it back up; a long upper wick means price rose but sellers pushed it back down. Example: a candle opens at 100, reaches a high of 108 and a low of 99, and closes at 107. The small upper wick and close near the high show buyers stayed in control. Read every candle this way: who won, and where was price rejected?"
+  },
+  {
+    "module": "a",
+    "order": 3,
+    "title": "Trend and Range: Two Market States",
+    "body": "Markets spend their time in one of two states. In a trend, price makes a staircase: an uptrend prints higher highs and higher lows, a downtrend prints lower highs and lower lows. In a range, price bounces sideways between a ceiling (resistance) and a floor (support) without making progress. The state decides the tactic. In an uptrend, the higher-probability trades are longs taken on pullbacks, not shorts against the flow. In a range, the edges are where decisions happen — the middle of a range is no-man's land, where price crosses back and forth and most false signals live. Before analysing anything else, answer one question in writing: is this market trending or ranging, and in which direction? If you cannot answer clearly, that is information too — unclear structure is one of the most common reasons ZoneSight answers NO TRADE."
+  },
+  {
+    "module": "a",
+    "order": 4,
+    "title": "Support, Resistance and Zones",
+    "body": "Support is a price area where falls have stopped and turned; resistance is an area where rises have stopped and turned. Treat them as zones, not exact lines — price rarely respects a single price to the pip. The more times a zone has been tested and respected, the more traders are watching it, and the more orders are likely to rest there. Zones also flip: when price breaks through resistance and holds above it, that same area often acts as support on the way back down. Practical method: before a session, mark the obvious zones above and below current price on your chart — the recent swing highs and lows are the natural candidates. Then wait for price to reach a zone and show you a reaction. Trading in the empty space between zones means your stop loss has no logical home, which usually means the trade has no logical basis either."
+  },
+  {
+    "module": "a",
+    "order": 5,
+    "title": "Timeframes: Same Market, Different Speeds",
+    "body": "A timeframe is simply how much time each candle represents: on the 15-minute chart each candle is 15 minutes of trading; on the daily chart each candle is a full day. The same market can look bullish on the daily chart and bearish on the 15-minute chart at the same moment — both are true at their own scale. The standard way to combine them: use a higher timeframe to set context and direction, and a lower timeframe to time the entry. A daily uptrend with a 15-minute pullback is a market pausing inside a larger rise, not necessarily reversing. Beginners make life easier by starting on higher timeframes, where candles form slowly, noise is lower, and there is time to run the checklist before acting. ZoneSight asks for the timeframe with every screenshot because a pattern's meaning is never timeframe-free."
+  },
+  {
+    "module": "b",
+    "order": 1,
+    "title": "Context Beats Shape",
+    "body": "The single most important candlestick lesson: a pattern is not its shape, it is its shape in a place. A doji — open and close nearly equal — at the bottom of a decline can mark sellers exhausting; the identical doji at the top of a rally can mark buyers exhausting. The candle only records a decision point; location gives it meaning. Before acting on any pattern, run three checks. Location: is the pattern at a zone, a swing extreme, or in the middle of nowhere? Trend: does the pattern agree with the current direction, or fight it? Confirmation: has the next candle actually closed in the pattern's direction? A beautiful pattern in the middle of a range, against the trend, with no confirmation, is three failures stacked on top of each other. ZoneSight's pattern training repeats this in every set: shape gets your attention, context earns the trade."
+  },
+  {
+    "module": "b",
+    "order": 2,
+    "title": "The Doji Family: Indecision Candles",
+    "body": "A doji forms when open and close are nearly the same price — the period ended in a draw. The wicks separate the family. A standard doji has modest wicks both ways: pure indecision. A dragonfly doji has a long lower wick and closes at its high: sellers pushed down, buyers recovered everything — at a low, that rejection can matter. A gravestone doji is the mirror: a long upper wick closing at its low, buyers rejected at a high. A long-legged doji has long wicks on both sides: a violent fight with no winner, common at turning points and in chop. None of these is a trade by itself. A doji says the previous push has stalled; what happens next decides. Wait for the following candle to close in one direction, ideally at a zone, before treating a doji as a reversal clue rather than market noise."
+  },
+  {
+    "module": "b",
+    "order": 3,
+    "title": "Hammer, Hanging Man, Shooting Star",
+    "body": "These three share one shape — a small body at one end of the range with a long wick at the other — and location alone decides their names and meaning. After a decline, at a support or demand zone, the shape is a hammer: price was driven down, buyers recovered it, and the long lower wick records the rejection. After a rise, the identical shape is a hanging man: a warning that sellers are starting to push back. Flip the wick upward after a rise and you get a shooting star: buyers pushed up, sellers slammed price back to the lows. In every case the candle is a clue, not an entry. The trade exists only when the next candle confirms — closing up after a hammer, down after a hanging man or shooting star — and when a stop can sit beyond the wick with room for the plan to pay."
+  },
+  {
+    "module": "b",
+    "order": 4,
+    "title": "Engulfing, Harami and Two-Candle Turns",
+    "body": "Two-candle patterns record a handover of control. In a bullish engulfing, a green candle's body completely covers the previous red body: buyers didn't just resist, they overwhelmed. Bearish engulfing is the mirror at highs. A harami is the opposite energy — a small candle contained inside the previous body, momentum draining away; a harami cross is the same shape with a doji as the small candle. The piercing line (a green candle closing more than halfway into a red body) and dark cloud cover (its bearish mirror) sit between the two: a strong counter-push that doesn't fully engulf. All of them mean more at extremes and zones than mid-range, and all of them strengthen when the following candle confirms. A two-candle turn in the middle of a trend, against that trend, with no zone underneath it, is a pattern to note — not to trade."
+  },
+  {
+    "module": "b",
+    "order": 5,
+    "title": "Stars, Soldiers and Continuation Patterns",
+    "body": "Three-candle patterns come in two families. Reversal stars: a morning star (big red candle, small indecision candle, big green candle) at a low, and an evening star at a high — the middle candle is the pause where control changes hands. Momentum sequences: three white soldiers are three strong green candles stair-stepping up; three black crows are their bearish mirror. Continuation patterns say a trend is resting, not ending: in rising three methods, a strong green candle is followed by small candles that hold inside its range, then another strong green candle resumes the move; falling three methods mirror it, and the mat hold is a stronger cousin of the same idea. The practical split: reversal patterns need a prior move to reverse and a zone to form at; continuation patterns need an existing trend. A 'reversal' with nothing before it is just three candles."
+  },
+  {
+    "module": "b",
+    "order": 6,
+    "title": "Predicting the Next Candle — and CRT",
+    "body": "Some educators teach candle prediction: reading the last few candles to forecast the next one. Candle impulse theory says that inside a bullish trend, two bullish candles in a row make a third bullish candle more likely — momentum begets momentum. Candle Range Theory (CRT) treats each candle as a range: in its three-stick model, a first candle sets the range, a second sweeps one side of it and closes back inside (a 'turtle soup' grab of liquidity), and a third is expected to run toward the opposite side. These models are tidy, teachable, and popular — and you should hold them at arm's length. ZoneSight includes them because traders use them, but they are presented as hypotheses to test on your own charts, never as established fact, and never as a reason to skip confirmation, zones, or risk rules.",
+    "note": "Unproven model: CRT and candle-prediction methods have NOT been validated. Independent tests — 108 versions of CRT-style rules across 7 markets, and a study of roughly 12,000 real 4-hour candles — found no validated edge, and narrow-range candles did not predict expansion as claimed. ZoneSight treats CRT as a model to be tested, not a fact."
+  },
+  {
+    "module": "c",
+    "order": 1,
+    "title": "Market Structure: Swings, Breaks and Shifts",
+    "body": "Structure is the skeleton every SMC/ICT idea hangs on. A swing high is a candle with lower highs on both sides; a swing low is the mirror — three-candle formations that mark the points price actually turned. Connect them and the trend reads itself: higher highs and higher lows are bullish structure, lower highs and lower lows are bearish. Structure changes on closes, not wicks. When price closes through the swing point that created the last leg, structure has broken (a break of structure, BOS); when it breaks against the prevailing trend, that is a market structure shift — the first evidence the other side is taking over. A wick poking through a level and closing back is not a break; it is often a liquidity grab instead (next lessons). Rule of thumb: if you cannot label the swings, you do not yet have a structure read — and without one, there is no trade."
+  },
+  {
+    "module": "c",
+    "order": 2,
+    "title": "Liquidity: Where the Stops Rest",
+    "body": "Liquidity means clusters of orders waiting to be filled — above all, stop losses. Stops gather in predictable places: just above old highs and just below old lows, and around equal highs and equal lows where two touches advertise the level to everyone. In the simplified framework ZoneSight teaches, track two pools. External range liquidity (ERL) sits outside the current leg — at and beyond its bounding swing high and swing low. Internal range liquidity (IRL) sits inside the leg — its order blocks and fair value gaps. Price rotates between them: after expanding to take external liquidity, it typically pulls back to take internal liquidity, forms the next higher low or lower high, then draws back out to the next external pool. Reading which pool was taken last frames what is likely next: expansion, or pullback."
+  },
+  {
+    "module": "c",
+    "order": 3,
+    "title": "Liquidity Sweeps: The Grab Before the Move",
+    "body": "A sweep is price pushing through an obvious level — an old high, an old low, equal highs — just far enough to trigger the stops resting there, then closing back inside. It looks like a breakout for a few minutes and behaves like the opposite: the move through the level was the purpose, collecting the orders on the other side. The tell is the close. A candle that wicks above the highs and closes back below them has swept; a candle that closes and holds above has broken out, which is a different event with a different plan. Sweeps matter most at clear pools (lesson 2) and at higher-timeframe levels. The disciplined response is never to chase the sweep itself: wait for the close back inside, then for displacement — a strong move away — before planning any entry in the sweep's opposite direction."
+  },
+  {
+    "module": "c",
+    "order": 4,
+    "title": "Order Blocks: The Last Opposing Candle",
+    "body": "An order block is the last opposing candle before a strong move away. Before a bullish expansion, the final down candle is the bullish order block; before a bearish expansion, the final up candle is the bearish one. The idea: that candle is where large buyers or sellers were active, and if price returns to the zone, unfilled interest may act again. Use it as a zone — the candle's body-to-wick range — not a line. A bullish order block inside a discount area (lesson 6), in an uptrend, after a sweep, is a confluence worth planning around. The block is invalidated when price closes decisively through it; a level price has already sliced through without reacting has spent its credibility. Like every concept in this module, an order block alone is not a signal — it is a place where a signal becomes worth taking."
+  },
+  {
+    "module": "c",
+    "order": 5,
+    "title": "Fair Value Gaps: Imbalance in Three Candles",
+    "body": "A fair value gap (FVG) is a three-candle imbalance. In the bullish version, the high of the first candle sits below the low of the third: the strong middle candle moved so fast that a strip of prices was barely traded. That strip is the gap. The ICT reading is that price often returns to trade through — 'fill' — part or all of an FVG before continuing, which makes gaps useful as pullback targets and entry zones. A bullish FVG inside a bullish structure, in discount, near an order block, is confluence; a random gap mid-range against the trend is trivia. Not every gap fills quickly, and a gap price has closed through is no longer support or resistance — it is history. Treat FVGs the way this whole module works: as one vote in a stack of evidence, never the whole election."
+  },
+  {
+    "module": "c",
+    "order": 6,
+    "title": "Premium, Discount, Equilibrium and OTE",
+    "body": "Take any clear price leg from swing low to swing high. Its midpoint — the 50% level — is equilibrium. Above it is premium, where longs are expensive; below it is discount, where they are cheap. The core ICT discipline is embarrassingly simple: look to buy in discount, look to sell in premium, and be suspicious of trades planned at equilibrium, where neither side has a price advantage. The optimal trade entry (OTE) refines the discount hunt: it is the retracement zone between the 61.8% and 78.6% Fibonacci levels of the leg, with 70.5% as the sweet spot. Worked example: a leg runs 1.1000 to 1.1100. The OTE zone is 1.1021–1.1038, sweet spot about 1.1030, all below the 1.1050 midpoint. The fib tool is a ruler for measuring the retracement — the entry still needs structure, a zone, and a stop that makes the plan pay."
+  },
+  {
+    "module": "d",
+    "order": 1,
+    "title": "Daily Bias: Decide Direction First",
+    "body": "A daily bias is a written answer, made before the session, to one question: if I trade today, which direction am I looking for? The answer is one of three — bullish, bearish, or neutral/wait — plus a confidence level and the condition that would prove the bias wrong (its invalidation). The bias does not create trades; it filters them. On a bullish-bias day, long setups get your attention and shorts need extraordinary evidence. On a neutral day, the default result is no trade at all. Writing it down before the open is the entire point: a bias formed calmly from yesterday's close, the overnight range and the levels ahead is a plan; a 'bias' invented mid-session to justify a trade you already want is just permission. Module (e) shows where the bias sits inside the full pre-session routine."
+  },
+  {
+    "module": "d",
+    "order": 2,
+    "title": "Marking PDH, PDL and the Midpoint",
+    "body": "The previous-day-candle model starts with three marks from yesterday's completed daily candle: the previous day high (PDH), the previous day low (PDL), and the midpoint between them — the previous day's equilibrium, (PDH + PDL) ÷ 2. Example on gold: yesterday ran from 2,612 to 2,680, so equilibrium is 2,646. The midpoint splits the day into a premium half and a discount half, and the model reads bias from where price works relative to it: holding in the upper half favours looking for the PDH side to be tested or swept; working in the lower half favours the PDL side. These levels are fixed for the whole session and expire at the next daily close — yesterday's levels, freshly drawn, not last week's leftovers. Mark them before the session, alongside the weekly levels from lesson 4.",
+    "note": "Educator heuristic, not a guarantee: the previous-day-candle model is a framework taught by trading educators (here, Decoding Nasdaq's presentation of ICT-style concepts). It organises levels and bias; it has no proven win rate, and ZoneSight presents it as a planning heuristic only."
+  },
+  {
+    "module": "d",
+    "order": 3,
+    "title": "The Sweep-and-Sustain Trigger",
+    "body": "In this model, touching PDH or PDL is not a signal. The trigger is a sweep plus a sustain: price trades through the level, then a candle closes back inside yesterday's range. Worked example: gold's PDH is 2,680. Price pushes to 2,688 in the morning, then a candle closes at 2,674, back inside. The sweep took the stops above the high; the close back inside says the breakout failed. The model's plan is short, with the stop beyond the sweep extreme (above 2,688), first target the midpoint (2,646), second target PDL (2,612) — and the plan is only taken if that target sequence pays at least 1:2 (module e). The failure mode matters as much: if candles close and hold above PDH, that is acceptance, not a sweep — the reversal is invalid, and the honest reads are continuation or NO TRADE.",
+    "note": "Educator heuristic, not a guarantee: the sweep-and-sustain trigger is part of the previous-day-candle model taught by educators. Treat it as a structured way to plan, confirm it against structure and zones, and let the risk rules — not the model — have the final word."
+  },
+  {
+    "module": "d",
+    "order": 4,
+    "title": "Weekly Levels, Failure to Displace, Next Day Model",
+    "body": "The daily-bias framework (taught by TTrades) widens the same logic. Mark the previous week high (PWH) and previous week low (PWL) beside the daily levels: a sweep of a weekly level carries more weight than a daily one. Read bias off the close: a day that sweeps the previous day's low and closes back inside its range leans bullish for the next day; a day that closes strongly through a level, with follow-through, leans the other way. When price pushes through a level but cannot displace — cannot move away and hold — that failure to displace itself flips the read back toward the range. The Next Day Model strings these reads together: today's sweep-and-close pattern sketches tomorrow's expected shape (for example, a bullish day that opens, dips to make its low, then rises to close high). Sketches, not prophecies — the next day's plan still needs its own levels and checks.",
+    "note": "Educator heuristic, not a guarantee: the daily-bias framework and the Next Day Model are educator-taught planning models (TTrades; the Next Day Model is credited there to the N9XM Trader). Use them to organise the day, never as a promise about it."
+  },
+  {
+    "module": "e",
+    "order": 1,
+    "title": "The 1% Rule and Position Size",
+    "body": "Start with the uncomfortable fact: most retail traders lose money. Risk rules do not change that statistic by making you right more often — they keep your losses small enough that being wrong is survivable. They never eliminate losses; no rule can. ZoneSight's core rule: risk at most 1% of the account on one trade. On the $10,000 house account that is $100 per trade. Position size is then arithmetic, not a feeling: size = risk ÷ stop distance. If your stop is 800 points away (say BTC long at 97,600 with the stop at 96,800), the size is $100 ÷ 800 = 0.125 units. A wider stop means a smaller size, always — the risk stays $100, the size absorbs the change. If a setup only 'works' with a bigger risk than 1%, the setup doesn't work. Reduce the size or answer NO TRADE."
+  },
+  {
+    "module": "e",
+    "order": 2,
+    "title": "Risk-to-Reward: The 1:2 Minimum",
+    "body": "Risk-to-reward (R:R) compares what a plan can make with what it risks: distance from entry to take-profit, divided by distance from entry to stop-loss. ZoneSight's minimum is 1:2 — the target must be at least twice as far as the stop. Example: long BTC at 97,600, stop at 96,800 (800 points of risk), take-profit at 99,200 (1,600 points of reward) — that is exactly 1:2, and the plan passes the gate. Move the target to 98,400 and the same entry pays only 1:1: the gate fails, whatever the chart looks like. The reason is arithmetic, not pessimism: at 1:2 you can be wrong more often than you are right and still not bleed out; at 1:1, ordinary losing streaks grind the account down. Measure both distances before entry, from the actual levels — a plan that cannot reach 1:2 to a realistic target is a NO TRADE."
+  },
+  {
+    "module": "e",
+    "order": 3,
+    "title": "Daily Loss Limit and the Kill Switch",
+    "body": "The 1% rule protects you trade by trade; the daily loss limit protects you from the day itself. ZoneSight's risk core carries a daily loss limit — $100 on the $10,000 house account — and when realised losses reach it, trading stops for the day. No exceptions, no 'one more to win it back': the urge to recover is exactly the state in which the worst decisions get made, and a capped day is a small, known cost while an uncapped day is how accounts end. The app also carries a kill switch that halts all trading activity immediately — use it when the limit is hit, when you notice you are trading angry or tired, or when anything about the session feels off. Understand what these tools are: brakes, not airbags that make crashing safe. They keep losses small and bounded. They never make losses impossible."
+  },
+  {
+    "module": "e",
+    "order": 4,
+    "title": "The Pre-Session Routine and Checklist",
+    "body": "Discipline is easier as a routine than as a resolution. Before the first trade, in a fixed order: (1) global cues — how the major markets closed overnight; (2) the volatility index — as a working guide, India VIX below about 15 suggests calmer conditions, above 15 higher expected movement (it measures expected movement, not direction); (3) market breadth — are most stocks advancing, or is the index being carried by a few names? (4) the overseas lead cue, such as GIFT Nifty for Indian markets. Then write the day's plan: bias (bullish, bearish or neutral/wait), confidence, and invalidation. Finally, the before-first-trade checks: data is fresh, the setup and its invalidation are defined, size and maximum risk are calculated, and you are genuinely prepared not to trade. Ten calm minutes here replace an hour of improvised decisions later."
+  },
+  {
+    "module": "e",
+    "order": 5,
+    "title": "NO TRADE Is a Result: Journal and Review",
+    "body": "A session with zero trades, taken because nothing met the standard, is a successful session — capital and confidence both intact. Write it in the journal anyway. The journal is where discipline becomes data: log every trade with its plan, its levels, its risk and its outcome, and log the no-trade days with the reason. Then review in blocks — ZoneSight's journal analytics works in blocks of 50 and 100 trades — comparing your first block with your latest: direction accuracy, realised R:R, how often you correctly stood aside, and your most repeated failure type, whether that is chasing, entering in chop, trading against structure, or oversized risk. You cannot fix a leak you have not named. Most traders review their wins and forget their patterns; the block review exists so the pattern — good or bad — is impossible to miss."
+  },
+  {
+    "module": "f",
+    "order": 1,
+    "title": "Rogue Trader — Never Hide a Loss",
+    "body": "Rogue Trader is a 1999 film based on the true story of Nick Leeson, a derivatives trader for Barings, Britain's oldest merchant bank. Posted to Singapore, Leeson both placed trades and settled them himself, with no real supervision. When his positions began to lose, he hid the losses in an error account numbered 88888 and reported profits instead. Every cover-up then needed a bigger trade to dig out of the hole, and the hidden losses kept compounding. Notice how ordinary it starts: one bad day, one small deception, then no honest way back. The lesson is ZoneSight's risk discipline in human form. A booked loss is information; a hidden loss is a bomb. That is why the 1% rule, the daily loss limit and the kill switch exist, and why they are not optional: the moment you hide a loss from your own journal, you have stopped trading and started gambling on not being found out.",
+    "note": "Watchlist source: the four titles named in a user-supplied Instagram reel (@divyanshu.jain, 30 November 2026). The reel teased a fifth title but did not name it, so it is not listed here. Films teach psychology and discipline, not strategy — treat this module as optional enrichment alongside Module E."
+  },
+  {
+    "module": "f",
+    "order": 2,
+    "title": "Scam 1992 — Manipulation and Greed",
+    "body": "Scam 1992: The Harshad Mehta Story is a 2020 Indian web series about the real rise of Harshad Mehta, a Bombay stockbroker who became the face of a euphoric bull market in the early 1990s. Mehta's gift was storytelling: he selected stocks, wrapped them in a convincing growth narrative, and a crowd of eager followers did the rest — prices rose because people believed, and people believed because prices rose. Behind the scenes, money that did not belong in equities was being channelled into the market to keep the story alive. Watch for the mechanism rather than the glamour: charisma, rising prices and other people's money can manufacture a 'sure thing' out of thin air. The ZoneSight lesson: if a rise needs a story and a crowd to keep going, it is not a setup. Trade chart structure with risk defined in advance — or NO TRADE."
+  },
+  {
+    "module": "f",
+    "order": 3,
+    "title": "Dumb Money — Crowds and Squeeze Risk",
+    "body": "Dumb Money is a 2023 film about the real GameStop episode of January 2021, when a crowd of small retail traders, organising online, piled into the shares of a struggling video-game retailer that big hedge funds had heavily shorted. As the price rocketed, the funds were squeezed: to close their positions they had to buy back at almost any price, which pushed the price higher still. The film follows ordinary people caught on both sides of the wave, and shows how quickly loyalty, euphoria and spite replaced analysis. Watch what a crowded trade does to everyone inside it: exits jam, prices gap violently, and the crowd that lifted the price can vanish overnight. The ZoneSight lesson is position sizing and humility. When a trade becomes a movement, volatility is no longer normal — size down, define the exit before you enter, and never mistake a crowd's conviction for an edge."
+  },
+  {
+    "module": "f",
+    "order": 4,
+    "title": "Margin Call — Risk and Liquidity First",
+    "body": "Margin Call is a 2011 film set over one night at a Wall Street investment bank as the 2008 financial crisis breaks. A junior analyst completes a risk model the firm's traders had left unfinished, and the numbers say the firm's mortgage positions could lose more than the firm is worth if the market moves against them. What follows is not shouting and panic but a cold chain of decisions about who knows, who decides, and what it means to sell something you know is broken. Notice that the danger was never hidden: the data existed all along — nobody had joined it up, and nobody wanted to hear it. The ZoneSight lesson: know your exposure before the market tells you. Total open risk, the worst case, and how fast you could exit are calm-hours questions — which is why this app puts your risk numbers first and treats liquidity as part of every setup."
+  }
+]
